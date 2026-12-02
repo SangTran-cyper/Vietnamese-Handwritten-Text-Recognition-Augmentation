@@ -1,0 +1,51 @@
+﻿file,group_id,writer_id,ref,hyp,char_edits,ref_chars,word_edits,ref_words,cer,ngram_seen_ratio,stratum
+20160518_0156_25302,tg_2_7,id_0156,là thanh niên 20 - 29 tuổi.,mưa mẹn quá lớn.,21,27,7,7,0.7777777777777778,1.0,seen
+20160603_0186_9244_2,tg_2_5,id_0186,sàn xe.,Bàn QCC.,4,7,2,2,0.5714285714285714,,short
+20160530_0177_9244_2,tg_1_5,id_0177,mũi thuốc thông tiểu.,mặt trải từng trẻn.,11,21,4,4,0.5238095238095238,1.0,seen
+20160523_0163_9244_1,tg_0_4,id_0163,"xin cấp cứu... Đó chỉ là một trong hàng ngàn trường hợp "" không nhờ cấp cứu đã... "".","mắu quả chủa... Đất chỉ công hàng công trường hập, không hỏng trải độc...",42,84,15,19,0.5,1.0,seen
+20160603_0186_9244_2,tg_1_2,id_0186,"Huệ đem chiếc băng ca đẩy vào nhà có nạn nhân. Người bệnh là một bà cụ lớn tuổi, bị bí tiểu bụng","thực đưa phía hằng ca đấy vào nhậ có nạo nhân dằng nhữ lạnh là một hà cụ lới tuổi, bị - trước bạng",34,96,16,23,0.3541666666666667,1.0,seen
+20160602_0182_25432_1,tg_3_8,id_0182,Hải,Hải.,1,3,1,1,0.3333333333333333,,short
+20160530_0178_9244_2,tg_1_4,id_0178,như cái trống hầu. BS Hà vừa chẩn đoán bệnh vừa an ủi và động viên tinh thần.,như cái trống hần. BS Hà vừa an ởi và đông viên thanh thần.,24,77,8,18,0.3116883116883117,1.0,seen
+20160527_0174_25300,tg_0_2,id_0174,sẽ thiếu nước ngọt và bị nước mặn xâm nhập trên diện rộng vì từ nay đến tháng 5 - 2004,"Sáchối đếu nới ngọi và bị nước mặn việc tiện phến diện rộng vì từ nạy đến từng 3 - 2004,",26,86,11,21,0.3023255813953488,1.0,seen
+20151209_0144_7398_1,tg_1_6,id_0144,buồn thảm.,buôn khẩm.,3,10,2,2,0.3,,short
+20160518_0155_25344,tg_1_6,id_0155,"có sự tham gia của các quốc gia, những cuộc đối thoại trực tuyến...","và có sự tham gia, những cuộc đối thoại trực tuyến...",20,67,5,14,0.29850746268656714,1.0,seen
+20151209_0144_7398_2,tg_4_4,id_0144,"biết, nhưng người ta vẫn ơn ớn và vẫn cứ tránh không tiếp xúc với bất cứ ai","biết, nhưng người ta vẫn với đá và vẫn trưởng tốc xúc với bất lùng ai",22,75,7,18,0.29333333333333333,0.0,novel
+20160510_0148_25472,tg_5_0,id_0148,"Theo dự kiến, hôm nay 24 - 3, HĐXX sẽ chuyển sang thẩm vấn nội dung cố ý","Theo dự kiến, làm ngạy 21 - 3,10 x5. Chuyền sang thảm vốn nêi dụng cống",21,72,13,18,0.2916666666666667,1.0,seen
+20151208_0146_7105_2,tg_3_5,id_0146,ngoài chợ để lo bữa cơm cho thợ. Ông Tám On và bạn bè không chỉ,"ngài chở để ba bừa cơm cho thợ, ông Tìm O nhận bờ không tử",18,63,12,16,0.2857142857142857,0.0,novel
+20160603_0186_9244_2,tg_2_4,id_0186,"cụ đòi ói mửa. Anh Huệ lấy bao nilông cho cụ nhưng không kịp nữa, cụ đã ói tràn ra",cụ đồi ởi mưa. Anh được lấy bao những cho cụ nhưng không hẹn năm. Của đã có trấn ra,22,82,10,20,0.2682926829268293,1.0,seen
+20151209_0144_7398_2,tg_1_5,id_0144,mang thai. Rồi em dâu tôi sinh con mới được hai tháng cũng chết.,mong thu. Rồi sau dân tôi sinh nháo nư được hai đứng cũng chết.,17,64,7,14,0.265625,0.0,novel
+20160603_0186_9244_2,tg_1_4,id_0186,Chi tiêm một mũi thuốc thông tiểu.,khi trên mư thuốc thông tiểu.,9,34,4,7,0.2647058823529412,1.0,seen
+20160518_0153_25303,tg_1_4,id_0153,dưới mọi hình thức.,chước : mọi hình thức.,5,19,2,4,0.2631578947368421,1.0,seen
+20160525_0169_25627_2,tg_2_4,id_0169,hoặc tiếp tục ở lại làm việc trong điều kiện khốn cùng như thế. Tất cả chúng tôi đều,hoặc tiến tục làm việc trong điều kiện khốn cùng như thế. Chúng tôi đầu mang,21,84,8,19,0.25,1.0,seen
+20160527_0174_25300,tg_0_5,id_0174,44.000 ha đất nông nghiệp gặp khó khăn về nguồn nước tưới vào cuối vụ đông xuân.,"44,000 ha đất nông nghiệp giảnh chốn về người nước tới vào của vộng xuân",20,80,10,17,0.25,1.0,seen
+20160602_0182_25432_1,tg_1_8,id_0182,cấp.,cấp,1,4,1,1,0.25,,short
+20151209_0144_7398_1,tg_2_5,id_0144,nhiễm HIV học chung với bọn trẻ. Làm sao mà tránh được chuyện lây,bị nhân HIV bạo chung ứ bạn trẻ. Làm sao mà tránh được chuyện lòng,16,65,6,14,0.24615384615384617,0.0,novel
+20151209_0144_7398_2,tg_3_2,id_0144,"chúng đang chứa một thằng cu nhiễm HIV "". Hằng ngày anh Diên phải rời nhà thật sớm","đang chứa một thắng ai nhẩm tắV "". Hằng ngày anh Dân phải vì nhà thật sai",20,82,8,18,0.24390243902439024,0.0,novel
+20160603_0192_25272,tg_0_2,id_0192,"bộ tại 6 đường phố chính của khu phố cổ Hội An, đồng thời tổ chức chợ đêm, các","bộ tại 6 đường phố cổ Hội An, đồng thời tổ chức chợ đơm, các",19,78,5,19,0.24358974358974358,1.0,seen
+20151209_0144_7398_1,tg_0_5,id_0144,"đến trường "". Nghẹn ngào, bà chỉ xuống hội trường, nơi đứa cháu gái 9 tuổi","ích tường "". Nghĩa ngày bố chỉ cuốn xuống hội trường, nơi đứa chái gái 9 tích",18,74,8,16,0.24324324324324326,0.0,novel
+20160603_0186_9244_2,tg_3_0,id_0186,Mùi ói xông nồng nặc.,chủi ói vòng nồng nặc.,5,21,2,5,0.23809523809523808,1.0,seen
+20151209_0144_7398_2,tg_0_4,id_0144,ruộng lúa và nhà cổ hấp dẫn du khách. Nhà anh Diên cũng ở trên một con đường,ruông hóa và nhà cổ hấp dân cho thanh. Nhà anh Dân cũng 8 một con đường,18,76,8,18,0.23684210526315788,0.0,novel
+20151209_0144_7398_2,tg_2_6,id_0144,"tâm thần, hai đứa con và đứa cháu nhỏ đã 18 tháng tuổi.","tâm thân, hại đứu nói và đứa cháo như đồ 18 đã tháng truổi.",13,55,9,13,0.23636363636363636,0.0,novel
+20151209_0145_7276_1,tg_2_6,id_0145,""" Để nó phát ra tiếng động khi chim dính ấy mà "" - vừa nói ông H.",cả Để nó phát ra tiếng động khi chơn nó chính ấy mà? vừa nói ông 1,15,65,8,18,0.23076923076923078,0.0,novel
+20160604_0193_25627_3,tg_2_7,id_0193,"Malaysia qua Thái Lan, Campuchia và đến cửa khẩu An Giang.","Nhưng xia qua Thái Lan, Camp Đưa và đốn của khẩu An Giang.",13,58,6,11,0.22413793103448276,1.0,seen
+20151209_0144_7398_1,tg_4_1,id_0144,vẫn cứ định kiến HIV ở đâu đó trong cái góc khuất của mại dâm và ma túy.,như định hiến tố với đâu đó trong cán gói thuất của mại dâm và ma tay.,16,72,9,18,0.2222222222222222,0.0,novel
+20160517_0149_9539_2,tg_3_5,id_0149,Chú bảo :,Chú bảo.,2,9,2,3,0.2222222222222222,,short
+20160530_0179_25288,tg_0_9,id_0179,sĩ kê đơn thuốc...,sĩ kẻ đơn thuốc,4,18,2,4,0.2222222222222222,1.0,seen
+20160604_0198_25300,tg_0_6,id_0198,tưới vào cuối vụ đông xuân.,Tước vào cuối vụi đông Xuôn,6,27,3,6,0.2222222222222222,1.0,seen
+20160521_0162_28472_1,tg_4_0,id_0162,"Phải chăng liều thuốc chưa đủ đô nên sai phạm ở đây lại tiếp diễn? Bên trên, hai CSGT và các cò",Phải chăng liều thuốc chưa đỡ nên sai phạm ở đây vẫn tiếp diễn? Gia CSGT và các có,20,95,7,22,0.21052631578947367,1.0,seen
+20151209_0144_7398_1,tg_1_3,id_0144,"trẻ là bộ đội đã nhiễm HIV và chết cách đây bảy năm. Bốn năm sau, con gái bà cũng","là đã bội nhiễm HàV : và chết cách đây bảy năm. Bối năm sau, con gán bà ảng",17,81,9,20,0.20987654320987653,0.0,novel
+20151209_0144_7398_2,tg_1_0,id_0144,Họ sợ. Còn vợ chồng anh Diên thì cứ ngồi cúi đầu nơi bàn nước. Anh phẫn uất :,Họ sợ. Còn vợ chồng anh Dân Đều của người cái dất mơi bàn nước. Anh phẩn vất :,16,77,9,19,0.2077922077922078,0.0,novel
+20151208_0146_7105_2,tg_3_4,id_0146,"Lắm lúc nhà không sẵn tiền, bà Tám phải mua chịu thực phẩm","Lắn lúc nhà không có sẵn trần, bà Tân phải mua chịu thực phẩp, ẩm",12,58,6,13,0.20689655172413793,0.0,novel
+20160722_0200_28472_1,tg_0_0,CaoHoangMinhTriet,Cung đường mãi lộ : Trạm thu phí di động Không chỉ ở Dầu Giây mà ở rất nhiều nơi nạn mãi lộ vẫn đang hoành hành.,Công đường mãi lội Trạm thu phí dượng không chỉ ở Dầu cây mà ở rất chiều ước nam nối lộ vẫn đang hànhình hànhư,23,112,13,27,0.20535714285714285,1.0,seen
+20151209_0144_7398_1,tg_0_6,id_0144,đang vô tư đứng bên cửa sổ nhìn xuống sông Hàn...,trong vô trưởng bên cửa bỏ nhìn xuống sông Hòn...,10,49,5,11,0.20408163265306123,0.0,novel
+20160722_0202_26749_1,tg_7_1,NguyenDucVanThanh,từ chối trả lời và nói không phản ứng gì dù những,tư chối Đải lời vài nói không phản ứng từ hai những,10,49,5,12,0.20408163265306123,1.0,seen
+20151208_0146_7105_2,tg_4_7,id_0146,giúp.,gúp.,1,5,1,1,0.2,,short
+20151208_0146_7105_2,tg_6_4,id_0146,ông Tám rất vui vì hầu hết những người được ông giúp đều chí,ông Tám rất vui vì hầu hết những người được vận chí,12,60,3,14,0.2,0.0,novel
+20160510_0148_25472,tg_3_5,id_0148,"các ban ngành xuống? "" "" - tòa hỏi.","các ban ngành xuống? "" Lt và hỏi",7,35,4,9,0.2,0.5,seen
+20160526_0172_9129_1,tg_2_6,id_0172,ngàn rừng núi Trường Sơn.,ngàn núi Trường Sơn.,5,25,1,5,0.2,1.0,seen
+20160602_0181_25439_1,tg_2_3,id_0181,thì trái lại những con người ấy đã bị đẩy xuống đáy cùng của cuộc sống! Cũng,thì trác lại những con người đã bị đặp rường đúng cùng giả cuộc sống! Cũng,15,76,6,17,0.19736842105263158,1.0,seen
+20160518_0157_25311,tg_1_3,id_0157,"mùi "" tù tội "". Với tiền phí dịch vụ trên 1.000 USD / người, công ty cho","mùi "" tù tội "". Với tiền phí dịch vu tiên 100 con, công ty cho",14,72,6,18,0.19444444444444445,1.0,seen
+20160527_0174_25300,tg_1_7,id_0174,phương thức quản lý tài nguyên nước.,phương thức quả lý từ ngặp nước.,7,36,3,7,0.19444444444444445,1.0,seen
+20160722_0202_26749_1,tg_7_0,NguyenDucVanThanh,"Các phóng viên đã đặt khá nhiều câu hỏi, nhưng ông Phương","có phấy viên đã đật khá nhiều cân bải, nhưng ông phương",11,57,6,12,0.19298245614035087,0.6667,seen
+20160518_0159_25475,tg_0_0,id_0159,TP.HCM : vay 500 tỉ đồng triển khai gấp các dự án cấp nước. UBND TP.HCM vừa đề,TP.HCM : vay 500 tỉ đồng trẩn khai gấp các dự án cấp nước. UBND TP.HCM của Chỉ Minh vừa đề,15,78,4,18,0.19230769230769232,1.0,seen
+20151209_0143_7398_3,tg_4_4,id_0143,HIV đã đẩy cộng đồng lâm vào cuộc chiến với kẻ thù giấu mặt - thạc sĩ Chu,HỐV đã đổng cộng đồng làm vào cuộc chúa với lễ thùng giấu mặt - thục số Chu,14,73,8,18,0.1917808219178082,0.0,novel
