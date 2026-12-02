@@ -1,0 +1,49 @@
+{
+  "purpose": "Pipeline check of A/B/C/D (+ supplementary BD and Bgeo) before spending GPU hours: 20 steps, 32 validation and 32 test lines. Numbers are meaningless.",
+  "defaults": {
+    "fraction": 1.0,
+    "seed": 42,
+    "epochs": 1,
+    "max_train_steps": 20,
+    "val_max": 32,
+    "test_max": 32,
+    "canvas": "96x1536",
+    "batch_size": 8
+  },
+  "runs": [
+    {
+      "aug": "none",
+      "name": "smoke_A"
+    },
+    {
+      "aug": "B",
+      "aug_config": "configs/aug_B_global.json",
+      "name": "smoke_B"
+    },
+    {
+      "aug": "C",
+      "aug_config": "configs/aug_C_local.json",
+      "name": "smoke_C"
+    },
+    {
+      "aug": "D",
+      "aug_config": "configs/aug_D_stroke.json",
+      "name": "smoke_D"
+    },
+    {
+      "aug": "BD",
+      "aug_config": "configs/aug_BD.json",
+      "name": "smoke_BD"
+    },
+    {
+      "aug": "B",
+      "aug_config": "configs/aug_Bgeo.json",
+      "name": "smoke_Bgeo"
+    },
+    {
+      "aug": "D",
+      "aug_config": "configs/aug_Ddia.json",
+      "name": "smoke_Ddia"
+    }
+  ]
+}

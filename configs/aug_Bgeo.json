@@ -1,0 +1,18 @@
+{
+  "group": "B",
+  "description": "Supplementary experiment E4 (designed after the main results): group B with only its geometric part (rotation, x-shear, vertical scale, fill and position), same probabilities as aug_B_global.json; no stroke-width change, no intensity change, no noise.",
+  "p_apply": 0.8,
+  "geometric": {
+    "p": 0.6,
+    "rotate_deg": 1.5,
+    "shear_x_deg": 8.0,
+    "scale_y": [
+      0.9,
+      1.1
+    ],
+    "fill": [
+      0.85,
+      1.0
+    ]
+  }
+}

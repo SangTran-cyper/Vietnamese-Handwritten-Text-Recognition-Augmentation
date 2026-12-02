@@ -1,0 +1,8 @@
+{
+  "group": "D",
+  "description": "Stroke-level augmentation on the online InkML trajectories (inspired by SlA/FgAA; no Bezier fitting, no Bayesian optimization). Sizes are fractions of the line's text-band height. Small strokes (diacritics/dots) only get a tiny shift. Starting values, check with src.aug_preview.",
+  "p_apply": 0.8,
+  "small_stroke_frac": 0.35,
+  "per_stroke_affine": {"p_stroke": 0.5, "rotate_deg": 6.0, "scale": [0.9, 1.1], "shift_frac": 0.03},
+  "control_point_jitter": {"p_stroke": 0.5, "spacing_frac": 0.25, "sigma_frac": 0.03}
+}

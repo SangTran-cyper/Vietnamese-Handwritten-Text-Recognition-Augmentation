@@ -1,0 +1,9 @@
+{
+  "purpose": "Choose the input canvas (96x1536 vs 96x2048) for ALL experiments using validation CER only. Rule fixed before running: pick 96x2048 only if its best validation CER is at least 5% (relative) lower than 96x1536; otherwise 96x1536.",
+  "defaults": {"aug": "none", "fraction": 1.0, "seed": 42, "epochs": 5, "batch_size": 8, "lr": 5e-05,
+               "val_max": 400, "skip_test": true},
+  "runs": [
+    {"name": "pilot_96x1536", "canvas": "96x1536"},
+    {"name": "pilot_96x2048", "canvas": "96x2048"}
+  ]
+}

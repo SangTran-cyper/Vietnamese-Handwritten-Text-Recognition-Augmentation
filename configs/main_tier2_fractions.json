@@ -1,0 +1,112 @@
+{
+  "purpose": "RQ3: A, B, C, D on nested 10/25/50/75% subsets of train (100% comes from tier 1, seed 42). One seed. Same epochs and early stopping as tier 1 (min_train_steps 0); change only before running and record it.",
+  "defaults": {
+    "canvas": "96x1536",
+    "epochs": 15,
+    "patience": 4,
+    "batch_size": 8,
+    "lr": 5e-05,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.05,
+    "val_max": 400,
+    "eval_subset_seed": 0,
+    "subset_seed": 42,
+    "seed": 42,
+    "min_train_steps": 0
+  },
+  "runs": [
+    {
+      "aug": "none",
+      "fraction": 0.1,
+      "name": "A_f10_s42"
+    },
+    {
+      "aug": "none",
+      "fraction": 0.25,
+      "name": "A_f25_s42"
+    },
+    {
+      "aug": "none",
+      "fraction": 0.5,
+      "name": "A_f50_s42"
+    },
+    {
+      "aug": "none",
+      "fraction": 0.75,
+      "name": "A_f75_s42"
+    },
+    {
+      "aug": "B",
+      "fraction": 0.1,
+      "aug_config": "configs/aug_B_global.json",
+      "name": "B_f10_s42"
+    },
+    {
+      "aug": "B",
+      "fraction": 0.25,
+      "aug_config": "configs/aug_B_global.json",
+      "name": "B_f25_s42"
+    },
+    {
+      "aug": "B",
+      "fraction": 0.5,
+      "aug_config": "configs/aug_B_global.json",
+      "name": "B_f50_s42"
+    },
+    {
+      "aug": "B",
+      "fraction": 0.75,
+      "aug_config": "configs/aug_B_global.json",
+      "name": "B_f75_s42"
+    },
+    {
+      "aug": "C",
+      "fraction": 0.1,
+      "aug_config": "configs/aug_C_local.json",
+      "name": "C_f10_s42"
+    },
+    {
+      "aug": "C",
+      "fraction": 0.25,
+      "aug_config": "configs/aug_C_local.json",
+      "name": "C_f25_s42"
+    },
+    {
+      "aug": "C",
+      "fraction": 0.5,
+      "aug_config": "configs/aug_C_local.json",
+      "name": "C_f50_s42"
+    },
+    {
+      "aug": "C",
+      "fraction": 0.75,
+      "aug_config": "configs/aug_C_local.json",
+      "name": "C_f75_s42"
+    },
+    {
+      "aug": "D",
+      "fraction": 0.1,
+      "aug_config": "configs/aug_D_stroke.json",
+      "name": "D_f10_s42"
+    },
+    {
+      "aug": "D",
+      "fraction": 0.25,
+      "aug_config": "configs/aug_D_stroke.json",
+      "name": "D_f25_s42"
+    },
+    {
+      "aug": "D",
+      "fraction": 0.5,
+      "aug_config": "configs/aug_D_stroke.json",
+      "name": "D_f50_s42"
+    },
+    {
+      "aug": "D",
+      "fraction": 0.75,
+      "aug_config": "configs/aug_D_stroke.json",
+      "name": "D_f75_s42"
+    }
+  ],
+  "canvas_decision": "pilot 2026-10-28 (5 epochs, aug none, seed 42, 400 val lines): best val CER 96x1536 = 0.0743, 96x2048 = 0.0833; rule fixed in advance (96x2048 only if >=5% relatively lower) -> 96x1536"
+}

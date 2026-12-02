@@ -1,0 +1,30 @@
+{
+  "group": "D",
+  "description": "Supplementary experiment E5 (designed after the main results, instructor suggestion): group D unchanged for large strokes; small strokes (diacritics, dots; extent < small_stroke_frac*h) are, with probability p_stroke, rotated and scaled about their centre and shifted by up to dx_frac*h / dy_frac*h, with the centre kept inside the horizontal extent of the nearest large stroke. Ranges are starting values chosen by hand and checked with src.aug_preview; h = text-band height.",
+  "p_apply": 0.8,
+  "small_stroke_frac": 0.35,
+  "per_stroke_affine": {
+    "p_stroke": 0.5,
+    "rotate_deg": 6.0,
+    "scale": [
+      0.9,
+      1.1
+    ],
+    "shift_frac": 0.03
+  },
+  "control_point_jitter": {
+    "p_stroke": 0.5,
+    "spacing_frac": 0.25,
+    "sigma_frac": 0.03
+  },
+  "diacritic": {
+    "p_stroke": 0.5,
+    "dx_frac": 0.08,
+    "dy_frac": 0.12,
+    "scale": [
+      0.8,
+      1.2
+    ],
+    "rotate_deg": 15.0
+  }
+}

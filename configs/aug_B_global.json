@@ -1,0 +1,8 @@
+{
+  "group": "B",
+  "description": "Global (whole-line) augmentation. Starting values, to be checked with src.aug_preview on TRAIN lines before any training; change only before the main runs and record the final file in Chapter 3.",
+  "p_apply": 0.8,
+  "geometric": {"p": 0.6, "rotate_deg": 1.5, "shear_x_deg": 8.0, "scale_y": [0.9, 1.1], "fill": [0.85, 1.0]},
+  "stroke_width": {"p": 0.3, "range": [1.5, 2.6]},
+  "photometric": {"p": 0.5, "ink_gray": [0, 70], "background_gray": [225, 255], "noise_sigma": [0, 6]}
+}

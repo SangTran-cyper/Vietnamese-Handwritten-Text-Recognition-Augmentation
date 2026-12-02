@@ -1,0 +1,100 @@
+{
+  "purpose": "RQ1/RQ2: A, B, C, D on 100% of train, 3 seeds each. Checkpoint chosen on the fixed 400-line validation subset; test evaluated once per run.",
+  "defaults": {
+    "canvas": "96x1536",
+    "epochs": 15,
+    "patience": 4,
+    "batch_size": 8,
+    "lr": 5e-05,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.05,
+    "val_max": 400,
+    "eval_subset_seed": 0,
+    "subset_seed": 42,
+    "fraction": 1.0
+  },
+  "runs": [
+    {
+      "aug": "none",
+      "seed": 42,
+      "keep_best": true,
+      "name": "A_f100_s42"
+    },
+    {
+      "aug": "none",
+      "seed": 43,
+      "keep_best": false,
+      "name": "A_f100_s43"
+    },
+    {
+      "aug": "none",
+      "seed": 44,
+      "keep_best": false,
+      "name": "A_f100_s44"
+    },
+    {
+      "aug": "B",
+      "seed": 42,
+      "keep_best": true,
+      "aug_config": "configs/aug_B_global.json",
+      "name": "B_f100_s42"
+    },
+    {
+      "aug": "B",
+      "seed": 43,
+      "keep_best": false,
+      "aug_config": "configs/aug_B_global.json",
+      "name": "B_f100_s43"
+    },
+    {
+      "aug": "B",
+      "seed": 44,
+      "keep_best": false,
+      "aug_config": "configs/aug_B_global.json",
+      "name": "B_f100_s44"
+    },
+    {
+      "aug": "C",
+      "seed": 42,
+      "keep_best": true,
+      "aug_config": "configs/aug_C_local.json",
+      "name": "C_f100_s42"
+    },
+    {
+      "aug": "C",
+      "seed": 43,
+      "keep_best": false,
+      "aug_config": "configs/aug_C_local.json",
+      "name": "C_f100_s43"
+    },
+    {
+      "aug": "C",
+      "seed": 44,
+      "keep_best": false,
+      "aug_config": "configs/aug_C_local.json",
+      "name": "C_f100_s44"
+    },
+    {
+      "aug": "D",
+      "seed": 42,
+      "keep_best": true,
+      "aug_config": "configs/aug_D_stroke.json",
+      "name": "D_f100_s42"
+    },
+    {
+      "aug": "D",
+      "seed": 43,
+      "keep_best": false,
+      "aug_config": "configs/aug_D_stroke.json",
+      "name": "D_f100_s43"
+    },
+    {
+      "aug": "D",
+      "seed": 44,
+      "keep_best": false,
+      "aug_config": "configs/aug_D_stroke.json",
+      "name": "D_f100_s44"
+    }
+  ],
+  "canvas_decision": "pilot 2026-10-28 (5 epochs, aug none, seed 42, 400 val lines): best val CER 96x1536 = 0.0743, 96x2048 = 0.0833; rule fixed in advance (96x2048 only if >=5% relatively lower) -> 96x1536"
+}

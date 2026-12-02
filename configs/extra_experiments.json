@@ -1,0 +1,114 @@
+{
+  "purpose": "Supplementary experiments designed AFTER the main results (instructor feedback, Nov 2026). Reported in a separate section; the planned tables are not changed. E1: BD (D then B), 100%, 3 seeds. E2: A, B, D at 10% with seeds 43 and 44 (same 443-line subset: subset_seed 42). E3: A and B, seed 42, up to 30 epochs, same patience and checkpoint rule. E4: Bgeo = B geometry only, 100%, seed 42. E5: Ddia = D with a stronger, constrained move of diacritic strokes (instructor suggestion), 100%, 3 seeds.",
+  "defaults": {
+    "canvas": "96x1536",
+    "epochs": 15,
+    "patience": 4,
+    "batch_size": 8,
+    "lr": 5e-05,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.05,
+    "val_max": 400,
+    "eval_subset_seed": 0,
+    "subset_seed": 42,
+    "min_train_steps": 0,
+    "fraction": 1.0
+  },
+  "runs": [
+    {
+      "name": "BD_f100_s42",
+      "aug": "BD",
+      "aug_config": "configs/aug_BD.json",
+      "seed": 42
+    },
+    {
+      "name": "BD_f100_s43",
+      "aug": "BD",
+      "aug_config": "configs/aug_BD.json",
+      "seed": 43
+    },
+    {
+      "name": "BD_f100_s44",
+      "aug": "BD",
+      "aug_config": "configs/aug_BD.json",
+      "seed": 44
+    },
+    {
+      "name": "A_f10_s43",
+      "aug": "none",
+      "seed": 43,
+      "fraction": 0.1
+    },
+    {
+      "name": "A_f10_s44",
+      "aug": "none",
+      "seed": 44,
+      "fraction": 0.1
+    },
+    {
+      "name": "B_f10_s43",
+      "aug": "B",
+      "seed": 43,
+      "fraction": 0.1,
+      "aug_config": "configs/aug_B_global.json"
+    },
+    {
+      "name": "B_f10_s44",
+      "aug": "B",
+      "seed": 44,
+      "fraction": 0.1,
+      "aug_config": "configs/aug_B_global.json"
+    },
+    {
+      "name": "D_f10_s43",
+      "aug": "D",
+      "seed": 43,
+      "fraction": 0.1,
+      "aug_config": "configs/aug_D_stroke.json"
+    },
+    {
+      "name": "D_f10_s44",
+      "aug": "D",
+      "seed": 44,
+      "fraction": 0.1,
+      "aug_config": "configs/aug_D_stroke.json"
+    },
+    {
+      "name": "A30_f100_s42",
+      "aug": "none",
+      "seed": 42,
+      "epochs": 30
+    },
+    {
+      "name": "B30_f100_s42",
+      "aug": "B",
+      "aug_config": "configs/aug_B_global.json",
+      "seed": 42,
+      "epochs": 30
+    },
+    {
+      "name": "Bgeo_f100_s42",
+      "aug": "B",
+      "aug_config": "configs/aug_Bgeo.json",
+      "seed": 42
+    },
+    {
+      "name": "Ddia_f100_s42",
+      "aug": "D",
+      "aug_config": "configs/aug_Ddia.json",
+      "seed": 42
+    },
+    {
+      "name": "Ddia_f100_s43",
+      "aug": "D",
+      "aug_config": "configs/aug_Ddia.json",
+      "seed": 43
+    },
+    {
+      "name": "Ddia_f100_s44",
+      "aug": "D",
+      "aug_config": "configs/aug_Ddia.json",
+      "seed": 44
+    }
+  ]
+}
