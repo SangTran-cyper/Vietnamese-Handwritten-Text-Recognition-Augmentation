@@ -1,0 +1,15 @@
+﻿file,group_id,writer_id,ref,hyp,char_edits,ref_chars,word_edits,ref_words,cer,ngram_seen_ratio,stratum
+20160518_0151_25432_1,tg_0_5,id_0151,"xã Xuân Hải, huyện Sông Cầu, tỉnh Phú Yên.","xã Xuân Hải, huyện Sông Cầu, tỉnh Phú Yên.",0,42,0,9,0.0,1.0,seen
+20160518_0156_25302,tg_1_6,id_0156,nghiện tập trung.,nghiện tập trung.,0,17,0,3,0.0,,short
+20160521_0162_28472_1,tg_4_7,id_0162,thông 20).,thông 20).,0,10,0,2,0.0,,short
+20160523_0165_25464_1,tg_3_8,id_0165,"nghiệp "".","nghiệp "".",0,9,0,2,0.0,,short
+20160525_0168_25283_1,tg_1_8,id_0168,trở thành người lượm ve chai...,trở thành người lượm ve chai...,0,31,0,6,0.0,1.0,seen
+20160530_0177_9244_2,tg_0_5,id_0177,như muốn lao vào xe cấp cứu.,như muốn lao vào xe cấp cứu.,0,28,0,7,0.0,1.0,seen
+20160530_0178_9244_2,tg_3_0,id_0178,Mùi ói xông nồng nặc.,Mùi ói xông nồng nặc.,0,21,0,5,0.0,1.0,seen
+20160602_0180_26558_3,tg_3_6,id_0180,ngành công nghiệp.,ngành công nghiệp.,0,18,0,3,0.0,,short
+20160602_0181_25439_1,tg_4_5,id_0181,của mình.,của mình.,0,9,0,2,0.0,,short
+20160602_0182_25432_1,tg_3_8,id_0182,Hải,Hải,0,3,0,1,0.0,,short
+20160603_0186_9244_2,tg_0_5,id_0186,cấp cứu.,cấp cứu.,0,8,0,2,0.0,,short
+20160603_0189_25311,tg_0_7,id_0189,việc là công nhân xây dựng.,việc là công nhân xây dựng.,0,27,0,6,0.0,1.0,seen
+20160604_0198_25300,tg_1_7,id_0198,nước.,nước.,0,5,0,1,0.0,,short
+20160722_0202_26749_1,tg_7_3,NguyenDucVanThanh,ông.,ông.,0,4,0,1,0.0,,short

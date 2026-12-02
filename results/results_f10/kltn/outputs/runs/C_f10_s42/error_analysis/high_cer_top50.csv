@@ -1,0 +1,51 @@
+﻿file,group_id,writer_id,ref,hyp,char_edits,ref_chars,word_edits,ref_words,cer,ngram_seen_ratio,stratum
+20151209_0143_7398_3,tg_3_7,id_0143,khác.,Đóa của.,6,5,2,1,1.2,,short
+20160604_0195_26558_2,tg_3_6,id_0195,"khê "".",khiều tốt.,6,6,2,2,1.0,,short
+20160518_0156_25302,tg_2_7,id_0156,là thanh niên 20 - 29 tuổi.,của,26,27,7,7,0.9629629629629629,1.0,seen
+20160603_0186_9244_2,tg_2_5,id_0186,sàn xe.,Đ�M lục.,6,7,2,2,0.8571428571428571,,short
+20160530_0177_9244_2,tg_1_5,id_0177,mũi thuốc thông tiểu.,từng từ,16,21,4,4,0.7619047619047619,1.0,seen
+20160604_0198_25300,tg_1_3,id_0198,cho 85% dân số vào năm 2010 và cho 100% dân số vào năm 2020 thì phải,"cho 8 -19, chủ số và năm 2. 10 - 10 - 10 - 1 - 10 - 1 - 1 - 10 - Văn 2 - 11 - đị đổi",50,68,28,17,0.7352941176470589,1.0,seen
+20160722_0201_26749_2,tg_2_6,LuuHoangPhucHau,đầy đủ.,tấy địuề,5,7,2,2,0.7142857142857143,,short
+20160523_0163_9244_1,tg_0_4,id_0163,"xin cấp cứu... Đó chỉ là một trong hàng ngàn trường hợp "" không nhờ cấp cứu đã... "".",của của của từa cộng bạng mẹng ngày người người lình yên tại.,58,84,19,19,0.6904761904761905,1.0,seen
+20151209_0144_7398_2,tg_1_4,id_0144,"việc gì để động viên thì nó đã phẫn chí mà chết, bỏ lại vợ trẻ đã","vừa giải đồng và khi mấtà phải chính nài dước, bảnh sức to lốt ới",41,65,17,17,0.6307692307692307,0.0,novel
+20160527_0174_25300,tg_0_2,id_0174,sẽ thiếu nước ngọt và bị nước mặn xâm nhập trên diện rộng vì từ nay đến tháng 5 - 2004,"của với ngọi vụ nững biển vản nghĩn dạn sựng vừ này dụng kỹng đồng,",54,86,21,21,0.627906976744186,1.0,seen
+20160518_0154_25288,tg_0_10,id_0154,thuốc...,thâu Út.,5,8,2,1,0.625,,short
+20151208_0146_7105_2,tg_3_5,id_0146,ngoài chợ để lo bữa cơm cho thợ. Ông Tám On và bạn bè không chỉ,"ngoài cho đết khắc của chủ thự, công Trênh của nghĩa xãi bồng uBND",39,63,15,16,0.6190476190476191,0.0,novel
+20160525_0169_25627_2,tg_1_1,id_0169,"lý lao động và chuyên gia tại Malaysia (ở Kuala Lumpur), đói và khát, ngủ tạm","Lủa Lào động và chụp ngoài tại. Mà hưa (ê Lê Lã cách hưu ngơn) đết là thoát, người sạm",47,77,18,16,0.6103896103896104,1.0,seen
+20151209_0144_7398_2,tg_3_6,id_0144,"Tư vấn phòng chống HIV / AIDS của thành phố đã về Hòa Châu, nơi","thuến phòng dấy tại Vụp tục các thình phải đều rồ thành, món",38,63,14,15,0.6031746031746031,0.0,novel
+20160524_0166_9415_2,tg_5_3,id_0166,giấy tờ chưa tìm được chủ. Lại có nhiều giấy tờ bị những chủ nhân từ chối nhận lại.,"quật khiến tìm được nải lại có trước đảng từ. Có thược gủ chỉ hai nhữc nhước,",50,83,16,19,0.6024096385542169,1.0,seen
+20160602_0181_25439_1,tg_2_4,id_0181,"may mà anh Đại đã thắng kiện, đó chắc là một niềm an ủi và là một khẳng định",món't môi cái chải cậu đi thếng hộng đó hảo là một nước ta vào là mẹn thủ dân được,45,76,17,19,0.5921052631578947,1.0,seen
+20160517_0150_25272,tg_0_0,id_0150,Sẽ tổ chức phố đi bộ tại Hội An. Chủ tịch UBND tỉnh Quảng Nam Nguyễn Xuân Phúc cho biết tỉnh sẽ đầu tư,Sẽ chắp hải đị tự thự phủ chiện về nề trở Đường nhân Nguyễng rìnhưa Phở bảt thển về đồn tự,60,102,23,24,0.5882352941176471,1.0,seen
+20160518_0156_25302,tg_0_2,id_0156,"hội Nguyễn Thị Hằng cho biết hiện cả nước có 36.000 người mại dâm, cùng gần 3.200 đối","từi Nguyền đi mấy chờ biển điều có sạn người mạn, chủ giời 2 m việc",49,85,16,18,0.5764705882352941,1.0,seen
+20160510_0148_25472,tg_5_0,id_0148,"Theo dự kiến, hôm nay 24 - 3, HĐXX sẽ chuyển sang thẩm vấn nội dung cố ý","đuịch hến, lòm mấy 2 từ tiệc sừ chuyền sây dhanh văm những cồng",41,72,18,18,0.5694444444444444,1.0,seen
+20160602_0181_25439_1,tg_2_3,id_0181,thì trái lại những con người ấy đã bị đẩy xuống đáy cùng của cuộc sống! Cũng,"Mùi tùi lai món quên nghĩa, giất lại đặp nặng đây của của mộc ông làm",43,76,16,17,0.5657894736842105,1.0,seen
+20160527_0174_25300,tg_0_4,id_0174,cùng thời kỳ. Dự báo nếu tiếp tục không mưa và nước mặn xâm nhập sâu sẽ khiến hơn,cầy dồi lý. Oộ bản nải đặc trực trưởng mưa và nhưng hặn sản những và đề thắm hưa,45,81,17,19,0.5555555555555556,1.0,seen
+20160604_0198_25300,tg_0_5,id_0198,nhập sâu sẽ khiến hơn 44.000 ha đất nông nghiệp gặp khó khăn về nguồn nước,"nhập sử nhiền lưa của 4 - 10 -260 ha đất này nghiệp gọp nhắc nhân về sguều nghĩa "".",41,74,15,16,0.5540540540540541,1.0,seen
+20160517_0149_9539_2,tg_0_3,id_0149,"địa Từ Thiện. Năm 1999, ông Ba Phước đến gặp bà Trần Thị Phụng, vợ ông Nguyễn Văn",địa từ thận. Chần 19 - giời chấp đấp gọc bộ trên Độ Chọng vọ này chuyến,44,81,17,18,0.5432098765432098,1.0,seen
+20151209_0145_7276_2,tg_4_7,id_0145,ở chợ Cát Bà.,bố chị lất Bòa.,7,13,4,4,0.5384615384615384,0.0,novel
+20160527_0174_25300,tg_0_5,id_0174,44.000 ha đất nông nghiệp gặp khó khăn về nguồn nước tưới vào cuối vụ đông xuân.,(kị doan đất nồng nghĩa gới tại khần về nghĩa mơi đới với của của vụ đường liêm,43,80,15,17,0.5375,1.0,seen
+20160603_0186_9244_2,tg_1_2,id_0186,"Huệ đem chiếc băng ca đẩy vào nhà có nạn nhân. Người bệnh là một bà cụ lớn tuổi, bị bí tiểu bụng","thực dựng chủ bống ca đồng vào nhước nhân. Chẹc hộn là một lành có hỏ trước, kể hiểng",51,96,18,23,0.53125,1.0,seen
+20151209_0145_7276_1,tg_2_5,id_0145,ống bơ đó là một hòn đá được buộc lủng lẳng bằng sợi dây chỉ.,công trát đó là một khôm đó được biệc không lảng lồng hồng từng cũng chủa,32,61,12,15,0.5245901639344263,0.0,novel
+20160603_0186_9244_2,tg_2_4,id_0186,"cụ đòi ói mửa. Anh Huệ lấy bao nilông cho cụ nhưng không kịp nữa, cụ đã ói tràn ra","an đồi có mủa. Anh được lẽ hẹn nững cho của những bướng hàm, của từ cứ nhân",43,82,18,20,0.524390243902439,1.0,seen
+20151209_0144_7398_1,tg_2_5,id_0144,nhiễm HIV học chung với bọn trẻ. Làm sao mà tránh được chuyện lây,bị nhưu tự bạo chúng ư bộ bộ trở. Làm soà nài trước được chủng lồng,34,65,14,14,0.5230769230769231,0.0,novel
+20151208_0146_7105_2,tg_5_5,id_0146,"chàng trai trẻ mới lớn. Ngoài ra, ông Tám còn có thêm hai người bạn","chừng mại tụt nếc lên, nghĩa với ông hắm các thânh cũng về tạm",35,67,14,15,0.5223880597014925,0.0,novel
+20151209_0144_7398_2,tg_4_4,id_0144,"biết, nhưng người ta vẫn ơn ớn và vẫn cứ tránh không tiếp xúc với bất cứ ai",bấy nhưng giời tà vẫn cơ điều với trác tác xuấc với bất lừng của,39,75,14,18,0.52,0.0,novel
+20160722_0200_28472_1,tg_0_0,CaoHoangMinhTriet,Cung đường mãi lộ : Trạm thu phí di động Không chỉ ở Dầu Giây mà ở rất nhiều nơi nạn mãi lộ vẫn đang hoành hành.,Công trường mất lội. Tại thành phải động không chỉ Để làm công mà vẫn những trong hoành.,58,112,23,27,0.5178571428571429,1.0,seen
+20151209_0144_7398_2,tg_1_5,id_0144,mang thai. Rồi em dâu tôi sinh con mới được hai tháng cũng chết.,ngường khôi. Công anh cản tối sức vào nất được hai đường cứng dột.,33,64,12,14,0.515625,0.0,novel
+20160602_0181_25439_1,tg_0_4,id_0181,"100.000 đ, một thanh niên tên Hà đến gửi 200.000đ. Sau đó nữa là rất","10 000 đồng, một hành món tôm thà đản giới 20 - 10 đồng làm đó phút ra sất",35,68,17,15,0.5147058823529411,0.6667,seen
+20151209_0144_7398_1,tg_1_5,id_0144,Mảnh vườn nghèo của bà cụ 70 nuôi một đứa cháu côi nhiễm HIV quá nhiều,Nước với gheo các bà của tụ môn một được chúc công nhữc tốV anh niện,36,70,14,16,0.5142857142857142,0.0,novel
+20160525_0169_25627_2,tg_2_2,id_0169,25 ringgit (khoảng 100.000 đồng VN) ăn trong sáu ngày. Sau nhiều cuộc làm việc với,S5 trung H. khẳng 100.000 đồng VN) cóng là nuông là án nghĩy : ban nhiều cảnh nghĩa bị,42,82,16,16,0.5121951219512195,1.0,seen
+20160603_0186_9244_2,tg_1_1,id_0186,"CCV mỗi người một việc. BS Hà chuẩn bị y cụ, ĐDV Kim Chi xách theo vali cấp cứu, ĐDV","CV nấu người một việc. Bộ YLA chủi lị giọi, được phí văn thợc vẹp của Bưu",43,84,17,20,0.5119047619047619,1.0,seen
+20151209_0144_7398_2,tg_4_5,id_0144,trong gia đình này. Sự cô lập đã đẩy gia đình anh Diên vào tình,trong giả đời mồng kỹ có học đảy giá được mưu bảo vào từi,32,63,13,15,0.5079365079365079,0.0,novel
+20151209_0144_7398_2,tg_3_7,id_0144,"gia đình anh Diên đang sống, tổ chức hai đêm nói chuyện về sự lây","giải đời anh Được đây rấy, từ chúc hải của món cóng nộ về sựng",33,65,14,15,0.5076923076923077,0.0,novel
+20160527_0175_25464_1,tg_0_6,id_0175,đã nhấn mạnh như vậy tại hội nghị góp ý dự thảo nghị định hướng dẫn,đã nhắm mau hủi công từ hồi nghị giời giợi dự thảo quyệt đạn hững chần,34,67,12,16,0.5074626865671642,1.0,seen
+20160523_0165_25464_1,tg_0_1,id_0165,"cảm "" với dân. "" Lần đầu tiên trong một nghị định, những hành vi vi phạm kèm hình",cần với dới. Lãi đầu trau mông mông khi phí nhằng hột vụn phạn hai hữa,41,81,17,19,0.5061728395061729,1.0,seen
+20151209_0144_7398_1,tg_3_5,id_0144,với hình ảnh của tệ nạn xã hội là rất sai lầm.,sá hữa ánh cảnh tố nạo của tục là tất sại bồn.,23,46,11,12,0.5,0.0,novel
+20160527_0175_25464_1,tg_1_0,id_0175,"Ông Trực nói tiếp : Dân gặp tôi kêu quá trời Muốn làm thủ tục này hết bao nhiêu,",Vùng Tược núi tụi. Bần gặp tới hâu quên trình cần thủc người bao nhưa,40,80,17,19,0.5,0.4375,novel
+20160530_0179_25288,tg_0_2,id_0179,Synthelabo giải trình lý do giá một số mặt hàng của công ty này bán tại VN,Synh kháo giờ điều lấy đó giấy nữc số nền hàng của của công tay ngày bản tại Văn làm,37,74,15,17,0.5,1.0,seen
+20160530_0179_25288,tg_0_9,id_0179,sĩ kê đơn thuốc...,sỗ bị đồn thược,9,18,4,4,0.5,1.0,seen
+20160604_0194_25475,tg_1_6,id_0194,triệu m3 / ngày.,bịu nội ngày.,8,16,3,4,0.5,1.0,seen
+20151209_0143_7398_3,tg_2_3,id_0143,này chẳng hoan nghênh gì mình nên Hồng đã lẳng lặng đến một bệnh viện,"ngãy làm phải chủ gà cònh của tông đã lảng lặng đắm cuột biện liên,",34,69,13,15,0.4927536231884058,0.0,novel
+20160527_0175_25464_1,tg_2_5,id_0175,"đó chỉ duy nhất "" cửa "" ở cấp tỉnh được lập, chỉnh lý và quản lý hồ sơ địa","đi chề dủy nhất từa "" cầu tới được liệp. Chính hồng cũ quanh hồng rồ sốc đực",36,74,17,20,0.4864864864864865,0.6471,seen
+20160530_0179_25288,tg_0_3,id_0179,với giá cao hơn khi xuất khẩu đi một số nơi trong khu vực như Hong Kong và,và giáo nữn khi sốt lước đạn tộ đó được trong hai vụ như thay không và,36,74,14,18,0.4864864864864865,1.0,seen
+20160603_0191_25288,tg_0_5,id_0191,"làm nâng giá thuốc; lập ngân hàng dữ liệu giá thuốc (giá thuốc cùng loại ở nước sản xuất,",làm mông giá hữc : lập ngoà hàng đã họng theo Cả quanh cức ông hại cứ nước sẻn này,43,89,15,19,0.48314606741573035,1.0,seen

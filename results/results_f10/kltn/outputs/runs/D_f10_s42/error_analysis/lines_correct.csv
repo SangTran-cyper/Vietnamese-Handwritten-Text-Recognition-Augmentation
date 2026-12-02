@@ -1,0 +1,26 @@
+﻿file,group_id,writer_id,ref,hyp,char_edits,ref_chars,word_edits,ref_words,cer,ngram_seen_ratio,stratum
+20151209_0145_7276_2,tg_4_5,id_0145,"của đơn vị chỉ có vài người, chia việc ra không đủ, đành phải","của đơn vị chỉ có vài người, chia việc ra không đủ, đành phải",0,61,0,14,0.0,0.0,novel
+20160510_0148_25472,tg_1_4,id_0148,là quyết định đối với các khoản vay NH.,là quyết định đối với các khoản vay NH.,0,39,0,9,0.0,1.0,seen
+20160518_0151_25432_1,tg_3_0,id_0151,Một số người đã xin được giấy phép UBND xã Xuân Hải để đổ đất nâng mặt,Một số người đã xin được giấy phép UBND xã Xuân Hải để đổ đất nâng mặt,0,70,0,17,0.0,1.0,seen
+20160518_0156_25302,tg_1_6,id_0156,nghiện tập trung.,nghiện tập trung.,0,17,0,3,0.0,,short
+20160518_0157_25311,tg_0_7,id_0157,công việc là công nhân xây dựng.,công việc là công nhân xây dựng.,0,32,0,7,0.0,1.0,seen
+20160521_0162_28472_1,tg_4_7,id_0162,thông 20).,thông 20).,0,10,0,2,0.0,,short
+20160523_0165_25464_1,tg_3_5,id_0165,trường hợp thuộc thẩm quyền quyết định của UBND cấp huyện là,trường hợp thuộc thẩm quyền quyết định của UBND cấp huyện là,0,60,0,12,0.0,1.0,seen
+20160523_0165_25464_1,tg_4_3,id_0165,"thuận ""?","thuận ""?",0,8,0,2,0.0,,short
+20160524_0167_25464_1,tg_2_5,id_0167,bản sao.,bản sao.,0,8,0,2,0.0,,short
+20160525_0168_25283_1,tg_1_8,id_0168,trở thành người lượm ve chai...,trở thành người lượm ve chai...,0,31,0,6,0.0,1.0,seen
+20160527_0173_25432_1,tg_1_3,id_0173,đã được UBND huyện Sông Cầu xem xét và ra quyết định cấp đất theo,đã được UBND huyện Sông Cầu xem xét và ra quyết định cấp đất theo,0,65,0,15,0.0,1.0,seen
+20160530_0178_9244_2,tg_3_0,id_0178,Mùi ói xông nồng nặc.,Mùi ói xông nồng nặc.,0,21,0,5,0.0,1.0,seen
+20160602_0180_26558_3,tg_3_6,id_0180,ngành công nghiệp.,ngành công nghiệp.,0,18,0,3,0.0,,short
+20160602_0181_25439_1,tg_4_5,id_0181,của mình.,của mình.,0,9,0,2,0.0,,short
+20160602_0182_25432_1,tg_0_6,id_0182,"cư mới tại xã Xuân Hải, huyện Sông Cầu, tỉnh Phú Yên.","cư mới tại xã Xuân Hải, huyện Sông Cầu, tỉnh Phú Yên.",0,53,0,12,0.0,1.0,seen
+20160602_0182_25432_1,tg_3_8,id_0182,Hải,Hải,0,3,0,1,0.0,,short
+20160602_0182_25432_1,tg_4_6,id_0182,ngày 15 - 12 - 2003 của UBND tỉnh Phú Yên là phải thu hồi đất,ngày 15 - 12 - 2003 của UBND tỉnh Phú Yên là phải thu hồi đất,0,61,0,16,0.0,1.0,seen
+20160602_0182_25432_1,tg_5_2,id_0182,kéo dài.,kéo dài.,0,8,0,2,0.0,,short
+20160603_0186_9244_2,tg_0_5,id_0186,cấp cứu.,cấp cứu.,0,8,0,2,0.0,,short
+20160603_0189_25311,tg_0_7,id_0189,việc là công nhân xây dựng.,việc là công nhân xây dựng.,0,27,0,6,0.0,1.0,seen
+20160603_0190_9244_2,tg_3_0,id_0190,Mùi ói xông nồng nặc.,Mùi ói xông nồng nặc.,0,21,0,5,0.0,1.0,seen
+20160604_0196_9244_2,tg_3_0,id_0196,Mùi ói xông nồng nặc.,Mùi ói xông nồng nặc.,0,21,0,5,0.0,1.0,seen
+20160604_0198_25300,tg_1_7,id_0198,nước.,nước.,0,5,0,1,0.0,,short
+20160722_0201_26749_2,tg_3_0,LuuHoangPhucHau,Nhưng đến nay đã ba năm kể từ thời điểm đường dây mua bán dâm,Nhưng đến nay đã ba năm kể từ thời điểm đường dây mua bán dâm,0,61,0,15,0.0,1.0,seen
+20160722_0202_26749_1,tg_7_3,NguyenDucVanThanh,ông.,ông.,0,4,0,1,0.0,,short
