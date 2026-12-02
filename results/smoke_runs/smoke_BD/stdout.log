@@ -1,0 +1,13 @@
+Loading weights:   0%|          | 0/478 [00:00<?, ?it/s]Loading weights:  50%|████▉     | 238/478 [00:00<00:00, 2366.40it/s]Loading weights: 100%|██████████| 478/478 [00:00<00:00, 2387.58it/s]
+[transformers] [1mVisionEncoderDecoderModel LOAD REPORT[0m from: microsoft/trocr-base-handwritten
+Key                         | Status  | 
+----------------------------+---------+-
+encoder.pooler.dense.bias   | MISSING | 
+encoder.pooler.dense.weight | MISSING | 
+
+Notes:
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+/kaggle/working/kltn/src/train.py:189: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  scaler.step(opt); scaler.update(); sched.step()
+{"epoch": 0, "step": 20, "train_loss": 8.251893854141235, "val_loss": 4.699595928192139, "val_cer_micro": 2.759682224428997, "val_wer_micro": 1.7763440860215054, "val_cer_macro": 8.223797007808942, "val_wer_macro": 4.672087917699131, "val_cer_novel": 3.898989898989899, "val_cer_seen": 2.4375, "n_val": 32, "val_ref_chars": 2014, "val_ref_words": 465, "lr": 3.7037037037037037e-05, "sec_train": 13.4, "sec_epoch": 48.1}
+DONE {"best_val_cer_micro": 2.759682224428997, "epochs_run": 1, "stopped": "max_train_steps (smoke test)", "peak_gpu_mem_gb": 9.57, "test_cer_micro": 2.248031496062992, "test_wer_micro": 1.258364312267658, "sec_total": 119.7}
