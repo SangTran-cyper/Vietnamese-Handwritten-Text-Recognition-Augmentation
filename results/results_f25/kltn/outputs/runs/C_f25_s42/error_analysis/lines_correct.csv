@@ -1,0 +1,71 @@
+﻿file,group_id,writer_id,ref,hyp,char_edits,ref_chars,word_edits,ref_words,cer,ngram_seen_ratio,stratum
+20151208_0146_7105_1,tg_4_6,id_0146,việc thiện.,việc thiện.,0,11,0,2,0.0,,short
+20151208_0146_7105_2,tg_0_8,id_0146,thấy nặng nhọc.,thấy nặng nhọc.,0,15,0,3,0.0,,short
+20151208_0146_7105_2,tg_2_0,id_0146,"Và cũng lắm lúc sắp đến ngày giao nhà nhưng chưa mua được cây,","Và cũng lắm lúc sắp đến ngày giao nhà nhưng chưa mua được cây,",0,62,0,14,0.0,0.0,novel
+20151208_0146_7105_2,tg_3_7,id_0146,trong xã.,trong xã.,0,9,0,2,0.0,,short
+20151209_0143_7398_3,tg_3_7,id_0143,khác.,khác.,0,5,0,1,0.0,,short
+20151209_0145_7276_1,tg_5_3,id_0145,bỏ vào bao.,bỏ vào bao.,0,11,0,3,0.0,,short
+20151209_0145_7276_2,tg_0_8,id_0145,tìm chốn ngủ.,tìm chốn ngủ.,0,13,0,3,0.0,,short
+20151209_0145_7276_2,tg_4_7,id_0145,ở chợ Cát Bà.,ở chợ Cát Bà.,0,13,0,4,0.0,0.0,novel
+20151209_0145_7276_2,tg_5_4,id_0145,hay không?,hay không?,0,10,0,2,0.0,,short
+20160517_0149_9539_2,tg_1_6,id_0149,tự nguyện đóng góp.,tự nguyện đóng góp.,0,19,0,4,0.0,1.0,seen
+20160517_0149_9539_2,tg_5_6,id_0149,"góp của vào các chương trình của địa phương như làm cầu, đường giao thông","góp của vào các chương trình của địa phương như làm cầu, đường giao thông",0,73,0,15,0.0,1.0,seen
+20160518_0151_25432_1,tg_0_5,id_0151,"xã Xuân Hải, huyện Sông Cầu, tỉnh Phú Yên.","xã Xuân Hải, huyện Sông Cầu, tỉnh Phú Yên.",0,42,0,9,0.0,1.0,seen
+20160518_0151_25432_1,tg_1_6,id_0151,UBND huyện Sông Cầu cấp.,UBND huyện Sông Cầu cấp.,0,24,0,5,0.0,1.0,seen
+20160518_0151_25432_1,tg_2_1,id_0151,tư theo phương thức chuyển giao quyền sử dụng đất xây dựng nhà ở. Thực chất,tư theo phương thức chuyển giao quyền sử dụng đất xây dựng nhà ở. Thực chất,0,75,0,16,0.0,1.0,seen
+20160518_0151_25432_1,tg_3_2,id_0151,"huyện Sông Cầu lại không trả lời dứt khoát, cứ hẹn lần hẹn lữa về việc sẽ","huyện Sông Cầu lại không trả lời dứt khoát, cứ hẹn lần hẹn lữa về việc sẽ",0,73,0,17,0.0,1.0,seen
+20160518_0154_25288,tg_0_7,id_0154,ngân hàng dữ liệu giá thuốc (giá thuốc cùng loại ở nước trong khu,ngân hàng dữ liệu giá thuốc (giá thuốc cùng loại ở nước trong khu,0,65,0,14,0.0,0.8182,seen
+20160518_0154_25288,tg_0_8,id_0154,"vực) để có cơ sở quản lý giá; quản lý khâu cung ứng, sử dụng","vực) để có cơ sở quản lý giá; quản lý khâu cung ứng, sử dụng",0,60,0,15,0.0,1.0,seen
+20160518_0157_25311,tg_0_7,id_0157,công việc là công nhân xây dựng.,công việc là công nhân xây dựng.,0,32,0,7,0.0,1.0,seen
+20160518_0157_25311,tg_1_0,id_0157,"Tuy nhiên theo các lao động này, bảy tháng qua họ chỉ có việc làm ít ngày","Tuy nhiên theo các lao động này, bảy tháng qua họ chỉ có việc làm ít ngày",0,73,0,17,0.0,0.9286,seen
+20160518_0159_25475,tg_1_0,id_0159,"Được biết, hiện UBND TP đang chỉ đạo các cơ quan liên quan tập trung nhiều biện","Được biết, hiện UBND TP đang chỉ đạo các cơ quan liên quan tập trung nhiều biện",0,79,0,17,0.0,1.0,seen
+20160519_0161_9129_2,tg_1_6,id_0161,những cây rừng lớn nhỏ.,những cây rừng lớn nhỏ.,0,23,0,5,0.0,1.0,seen
+20160519_0161_9129_2,tg_3_4,id_0161,"cũng không cầm được xúc động : "" Dù có một số người bị chấn thương,","cũng không cầm được xúc động : "" Dù có một số người bị chấn thương,",0,67,0,16,0.0,1.0,seen
+20160519_0161_9129_2,tg_4_6,id_0161,"việc, công nhân đào vàng của Công ty Trường Sơn vẫn ngồi chờ chào","việc, công nhân đào vàng của Công ty Trường Sơn vẫn ngồi chờ chào",0,65,0,14,0.0,1.0,seen
+20160521_0162_28472_1,tg_2_5,id_0162,rộng.,rộng.,0,5,0,1,0.0,,short
+20160521_0162_28472_1,tg_3_2,id_0162,án phát hiện trạm 20 tổ chức nhận mãi lộ có hệ thống và mang tính tập thể.,án phát hiện trạm 20 tổ chức nhận mãi lộ có hệ thống và mang tính tập thể.,0,74,0,18,0.0,1.0,seen
+20160521_0162_28472_1,tg_4_7,id_0162,thông 20).,thông 20).,0,10,0,2,0.0,,short
+20160523_0164_9415_3,tg_2_5,id_0164,nhu cầu.,nhu cầu.,0,8,0,2,0.0,,short
+20160524_0167_25464_1,tg_0_6,id_0167,đã nhấn mạnh như vậy tại hội nghị góp ý dự thảo nghị định hướng dẫn,đã nhấn mạnh như vậy tại hội nghị góp ý dự thảo nghị định hướng dẫn,0,67,0,16,0.0,1.0,seen
+20160524_0167_25464_1,tg_2_5,id_0167,bản sao.,bản sao.,0,8,0,2,0.0,,short
+20160524_0167_25464_1,tg_3_3,id_0167,quyền sử dụng đất đối với trường hợp thuộc thẩm quyền quyết định của UBND cấp huyện là không ổn.,quyền sử dụng đất đối với trường hợp thuộc thẩm quyền quyết định của UBND cấp huyện là không ổn.,0,96,0,20,0.0,1.0,seen
+20160524_0167_25464_1,tg_3_5,id_0167,"nghiệp "".","nghiệp "".",0,9,0,2,0.0,,short
+20160525_0168_25283_1,tg_0_5,id_0168,"làm. Lận đận vì bài báo. Cũng như số phận của vợ chồng anh Đại, những","làm. Lận đận vì bài báo. Cũng như số phận của vợ chồng anh Đại, những",0,69,0,16,0.0,1.0,seen
+20160525_0168_25283_1,tg_0_7,id_0168,bây giờ phiêu bạt khắp nơi.,bây giờ phiêu bạt khắp nơi.,0,27,0,6,0.0,1.0,seen
+20160525_0168_25283_1,tg_1_8,id_0168,trở thành người lượm ve chai...,trở thành người lượm ve chai...,0,31,0,6,0.0,1.0,seen
+20160525_0168_25283_1,tg_2_4,id_0168,"xã Đào Viên, huyện Quế Võ (Bắc Ninh) nhắn tin rằng : "" Sao các con","xã Đào Viên, huyện Quế Võ (Bắc Ninh) nhắn tin rằng : "" Sao các con",0,66,0,16,0.0,1.0,seen
+20160525_0168_25283_1,tg_2_7,id_0168,"nhơ này "".","nhơ này "".",0,10,0,3,0.0,,short
+20160525_0168_25283_1,tg_4_0,id_0168,"Anh khẳng định : "" Trong vụ kiện này, tiền bạc đối với tôi không phải là tất cả,","Anh khẳng định : "" Trong vụ kiện này, tiền bạc đối với tôi không phải là tất cả,",0,80,0,19,0.0,1.0,seen
+20160527_0173_25432_1,tg_1_3,id_0173,đã được UBND huyện Sông Cầu xem xét và ra quyết định cấp đất theo,đã được UBND huyện Sông Cầu xem xét và ra quyết định cấp đất theo,0,65,0,15,0.0,1.0,seen
+20160527_0173_25432_1,tg_2_0,id_0173,"Được biết, dự án qui hoạch phát triển khu dân cư mới tại xã Xuân Hải được","Được biết, dự án qui hoạch phát triển khu dân cư mới tại xã Xuân Hải được",0,73,0,17,0.0,1.0,seen
+20160527_0175_25464_1,tg_3_6,id_0175,"chức sự nghiệp "".","chức sự nghiệp "".",0,17,0,4,0.0,0.0,novel
+20160530_0177_9244_2,tg_3_0,id_0177,Mùi ói xông nồng nặc.,Mùi ói xông nồng nặc.,0,21,0,5,0.0,1.0,seen
+20160530_0178_9244_2,tg_3_0,id_0178,Mùi ói xông nồng nặc.,Mùi ói xông nồng nặc.,0,21,0,5,0.0,1.0,seen
+20160602_0180_26558_3,tg_0_3,id_0180,"thần nghị quyết trung ương 6 (lần 2). Theo đó, tiếp tục thực","thần nghị quyết trung ương 6 (lần 2). Theo đó, tiếp tục thực",0,60,0,13,0.0,1.0,seen
+20160602_0180_26558_3,tg_0_7,id_0180,các công trình trọng điểm.,các công trình trọng điểm.,0,26,0,5,0.0,1.0,seen
+20160602_0180_26558_3,tg_1_1,id_0180,có hành vi sai trái và những người bao che. Thực hiện tốt các quy,có hành vi sai trái và những người bao che. Thực hiện tốt các quy,0,65,0,15,0.0,1.0,seen
+20160602_0180_26558_3,tg_3_6,id_0180,ngành công nghiệp.,ngành công nghiệp.,0,18,0,3,0.0,,short
+20160602_0181_25439_1,tg_1_6,id_0181,hiệu hiệp sĩ.,hiệu hiệp sĩ.,0,13,0,3,0.0,,short
+20160602_0181_25439_1,tg_4_5,id_0181,của mình.,của mình.,0,9,0,2,0.0,,short
+20160602_0182_25432_1,tg_1_0,id_0182,Họ lập tức thông báo với người thân và bạn bè đến nộp đơn xin,Họ lập tức thông báo với người thân và bạn bè đến nộp đơn xin,0,61,0,15,0.0,1.0,seen
+20160602_0182_25432_1,tg_1_3,id_0182,(Bình Định) và huyện Sông Cầu (Phú Yên) đã được UBND huyện,(Bình Định) và huyện Sông Cầu (Phú Yên) đã được UBND huyện,0,58,0,12,0.0,1.0,seen
+20160602_0182_25432_1,tg_2_1,id_0182,Hải được đầu tư theo phương thức chuyển giao quyền sử dụng đất,Hải được đầu tư theo phương thức chuyển giao quyền sử dụng đất,0,62,0,13,0.0,1.0,seen
+20160602_0182_25432_1,tg_3_8,id_0182,Hải,Hải,0,3,0,1,0.0,,short
+20160602_0182_25432_1,tg_4_6,id_0182,ngày 15 - 12 - 2003 của UBND tỉnh Phú Yên là phải thu hồi đất,ngày 15 - 12 - 2003 của UBND tỉnh Phú Yên là phải thu hồi đất,0,61,0,16,0.0,1.0,seen
+20160602_0182_25432_1,tg_5_2,id_0182,kéo dài.,kéo dài.,0,8,0,2,0.0,,short
+20160603_0185_25300,tg_1_6,id_0185,thực hiện phương thức quản lý tài nguyên nước.,thực hiện phương thức quản lý tài nguyên nước.,0,46,0,9,0.0,1.0,seen
+20160603_0186_9244_2,tg_0_5,id_0186,cấp cứu.,cấp cứu.,0,8,0,2,0.0,,short
+20160603_0188_25311,tg_0_0,id_0188,17 lao động trở về từ Malaysia vì không có việc làm. Tại Công ty Thương mại xuất,17 lao động trở về từ Malaysia vì không có việc làm. Tại Công ty Thương mại xuất,0,80,0,18,0.0,1.0,seen
+20160603_0189_25311,tg_0_0,id_0189,17 lao động trở về từ Malaysia vì không có việc làm. Tại Công ty,17 lao động trở về từ Malaysia vì không có việc làm. Tại Công ty,0,64,0,15,0.0,1.0,seen
+20160603_0189_25311,tg_0_7,id_0189,việc là công nhân xây dựng.,việc là công nhân xây dựng.,0,27,0,6,0.0,1.0,seen
+20160604_0194_25475,tg_0_4,id_0194,"hoàn trả vốn gốc và lãi là ngày 31 - 12 - 2004, Công ty Cấp nước TP","hoàn trả vốn gốc và lãi là ngày 31 - 12 - 2004, Công ty Cấp nước TP",0,67,0,18,0.0,1.0,seen
+20160604_0196_9244_2,tg_0_6,id_0196,vào xe cấp cứu.,vào xe cấp cứu.,0,15,0,4,0.0,1.0,seen
+20160604_0196_9244_2,tg_3_0,id_0196,Mùi ói xông nồng nặc.,Mùi ói xông nồng nặc.,0,21,0,5,0.0,1.0,seen
+20160604_0198_25300,tg_1_7,id_0198,nước.,nước.,0,5,0,1,0.0,,short
+20160722_0200_28472_1,tg_2_4,CaoHoangMinhTriet,Bộ để điều tra mở rộng.,Bộ để điều tra mở rộng.,0,23,0,6,0.0,1.0,seen
+20160722_0201_26749_2,tg_3_0,LuuHoangPhucHau,Nhưng đến nay đã ba năm kể từ thời điểm đường dây mua bán dâm,Nhưng đến nay đã ba năm kể từ thời điểm đường dây mua bán dâm,0,61,0,15,0.0,1.0,seen
+20160722_0201_26749_2,tg_3_1,LuuHoangPhucHau,"bị phanh phui và khi vụ án được đưa ra xét xử, mới lộ ra sự việc","bị phanh phui và khi vụ án được đưa ra xét xử, mới lộ ra sự việc",0,64,0,17,0.0,1.0,seen
+20160722_0202_26749_1,tg_0_7,NguyenDucVanThanh,"người chưa thành niên nhưng không bị khởi tố, truy tố.","người chưa thành niên nhưng không bị khởi tố, truy tố.",0,54,0,11,0.0,1.0,seen
+20160722_0202_26749_1,tg_3_8,NguyenDucVanThanh,điều tra đã kết luận.,điều tra đã kết luận.,0,21,0,5,0.0,1.0,seen
+20160722_0202_26749_1,tg_4_7,NguyenDucVanThanh,"thức cảnh cáo "".","thức cảnh cáo "".",0,16,0,4,0.0,1.0,seen
+20160722_0202_26749_1,tg_7_3,NguyenDucVanThanh,ông.,ông.,0,4,0,1,0.0,,short

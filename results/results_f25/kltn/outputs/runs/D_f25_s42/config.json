@@ -1,0 +1,85 @@
+{
+  "name": "D_f25_s42",
+  "ink_dir": "/kaggle/input/datasets/phuocsangtran/dataset-dulieu/InkData_line/InkData_line",
+  "manifest": "outputs/validation/manifest.csv",
+  "out_root": "outputs/runs",
+  "model": "microsoft/trocr-base-handwritten",
+  "canvas": "96x1536",
+  "aug": "D",
+  "aug_config": "configs/aug_D_stroke.json",
+  "fraction": 0.25,
+  "seed": 42,
+  "subset_seed": 42,
+  "epochs": 15,
+  "batch_size": 8,
+  "lr": 5e-05,
+  "weight_decay": 0.01,
+  "warmup_ratio": 0.05,
+  "max_grad_norm": 1.0,
+  "patience": 4,
+  "max_len": 160,
+  "max_new_tokens": 160,
+  "num_workers": 2,
+  "eval_batch_size": 32,
+  "val_max": 400,
+  "test_max": 0,
+  "eval_subset_seed": 0,
+  "max_train_steps": 0,
+  "min_train_steps": 0,
+  "no_amp": false,
+  "resume": false,
+  "skip_test": false,
+  "keep_best": false,
+  "gpu": 1,
+  "augmentation_config": {
+    "group": "D",
+    "description": "Stroke-level augmentation on the online InkML trajectories (inspired by SlA/FgAA; no Bezier fitting, no Bayesian optimization). Sizes are fractions of the line's text-band height. Small strokes (diacritics/dots) only get a tiny shift. Starting values, check with src.aug_preview.",
+    "p_apply": 0.8,
+    "small_stroke_frac": 0.35,
+    "per_stroke_affine": {
+      "p_stroke": 0.5,
+      "rotate_deg": 6.0,
+      "scale": [
+        0.9,
+        1.1
+      ],
+      "shift_frac": 0.03
+    },
+    "control_point_jitter": {
+      "p_stroke": 0.5,
+      "spacing_frac": 0.25,
+      "sigma_frac": 0.03
+    }
+  },
+  "n_train_lines": 1108,
+  "train_subset": {
+    "n_lines": 1108,
+    "n_writers": 105,
+    "n_chars": 74073
+  },
+  "n_val_lines": 400,
+  "n_test_lines": 1634,
+  "normalization": "NFC; whitespace runs -> single space, trimmed; case, punctuation and diacritics kept; Levenshtein sub=ins=del=1; CER over characters, WER over space-separated words",
+  "decoding": "greedy (num_beams=1)",
+  "amp_fp16": true,
+  "mean": [
+    0.5,
+    0.5,
+    0.5
+  ],
+  "std": [
+    0.5,
+    0.5,
+    0.5
+  ],
+  "env": {
+    "python": "3.13.15",
+    "torch": "2.11.0+cu128",
+    "transformers": "5.20.2",
+    "device": "cuda:1",
+    "gpu": "Tesla T4"
+  },
+  "steps_per_epoch": 139,
+  "epochs_effective": 15,
+  "total_steps_planned": 2085
+}
