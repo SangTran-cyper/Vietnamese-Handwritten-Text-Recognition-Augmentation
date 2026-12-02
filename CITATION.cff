@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Nếu bạn dùng mã nguồn hoặc kết quả này, vui lòng trích dẫn bài báo."
+title: "Data augmentation for Vietnamese handwritten text recognition on unseen writers (VNOnDB + TrOCR)"
+authors:
+  - family-names: "Trần"
+    given-names: "Phước Sang"
+  - family-names: "Lê"
+    given-names: "Thị Vĩnh Thanh"
+version: "1.0.0"
+date-released: "2026-12-02"
+license: MIT
+repository-code: "https://github.com/TÀI-KHOẢN/Vietnamese-Handwritten-Text-Recognition-Augmentation"
