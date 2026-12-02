@@ -1,0 +1,31 @@
+{
+  "n": 4,
+  "n_train_ngrams": 33672,
+  "splits": {
+    "validation": {
+      "n_lines": 1229,
+      "n_scored": 1200,
+      "mean_ratio": 0.863,
+      "share_ge_0_9": 0.846,
+      "share_ge_0_5": 0.868,
+      "share_lt_0_5": 0.133,
+      "share_lt_0_2": 0.132,
+      "exact_line_in_train": 0.072,
+      "distinct_source_ids": 24,
+      "source_ids_also_in_train": 20
+    },
+    "test": {
+      "n_lines": 1634,
+      "n_scored": 1592,
+      "mean_ratio": 0.772,
+      "share_ge_0_9": 0.739,
+      "share_ge_0_5": 0.781,
+      "share_lt_0_5": 0.219,
+      "share_lt_0_2": 0.214,
+      "exact_line_in_train": 0.089,
+      "distinct_source_ids": 38,
+      "source_ids_also_in_train": 29
+    }
+  },
+  "distinct_source_ids_train": 69
+}
