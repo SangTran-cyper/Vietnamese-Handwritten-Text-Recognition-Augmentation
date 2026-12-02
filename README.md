@@ -1,4 +1,41 @@
-# KLTN – Tăng cường dữ liệu cho nhận dạng chữ viết tay tiếng Việt (VNOnDB + TrOCR)
+# Tăng cường dữ liệu cho nhận dạng chữ viết tay tiếng Việt trên người viết mới (VNOnDB + TrOCR)
+
+Mã nguồn và kết quả thực nghiệm đi kèm bài báo:
+
+> Trần Phước Sang, Lê Thị Vĩnh Thanh. *Tăng cường dữ liệu toàn dòng và mức nét cho nhận dạng chữ viết tay tiếng Việt trên người viết chưa xuất hiện: đánh giá có kiểm soát với TrOCR trên VNOnDB.* Student Scientific Research Communication, 2026.
+
+## Cấu trúc kho mã
+
+| Thư mục | Nội dung |
+|---|---|
+| `src/` | tiền xử lý, bốn nhóm tăng cường (A–D), huấn luyện, đánh giá, tổng hợp |
+| `configs/` | kế hoạch thí nghiệm (tầng 1, tầng 2, thí nghiệm thăm dò) |
+| `tests/` | kiểm thử tự động |
+| `notebooks/` | notebook chạy trên Kaggle (GPU T4) |
+| `docs/PROTOCOL.md` | giao thức thực nghiệm |
+| `results/` | kết quả thô từng phiên: `results42/43/44` (100% dữ liệu, seed 42–44), `results_f10…f75` (10–75% dữ liệu), `results_extra1/2` (thí nghiệm thăm dò) |
+| `outputs/report*/` | bảng và hình tổng hợp dùng trong bài |
+
+## Dữ liệu
+VNOnDB **không** nằm trong kho này. Tải từ nguồn gốc (Nguyen et al., *Pattern Recognition*, 2018) và đặt vào `data/InkData_line/` và `data/VNOnDB_ICFHR2018_dataSplit/`.
+
+## Tái lập các bảng của bài
+```
+pip install -r requirements.txt
+python -m unittest discover -s tests
+python -m src.aggregate --inputs results/results42 results/results43 results/results44 --out_dir outputs/report
+python -m src.stratum_analysis --inputs results/results42 results/results43 results/results44
+python -m src.extra_report --inputs results/results42 results/results43 results/results44 results/results_f10 results/results_extra1 results/results_extra2 --out_dir outputs/report_extra
+```
+
+## Trích dẫn
+Xem `CITATION.cff` (nút "Cite this repository" ở cột bên phải).
+
+## Giấy phép
+Mã nguồn theo giấy phép MIT (`LICENSE`). Dữ liệu VNOnDB theo giấy phép của tác giả bộ dữ liệu.
+
+---
+# Hướng dẫn chi tiết (từ README gốc của dự án)
 
 Giao thức thực nghiệm (dùng để viết Chương 3): `docs/PROTOCOL.md`.
 
