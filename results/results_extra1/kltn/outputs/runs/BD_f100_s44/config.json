@@ -1,0 +1,129 @@
+{
+  "name": "BD_f100_s44",
+  "ink_dir": "/kaggle/input/datasets/phuocsangtran/dataset-dulieu/InkData_line/InkData_line",
+  "manifest": "outputs/validation/manifest.csv",
+  "out_root": "outputs/runs",
+  "model": "microsoft/trocr-base-handwritten",
+  "canvas": "96x1536",
+  "aug": "BD",
+  "aug_config": "configs/aug_BD.json",
+  "fraction": 1.0,
+  "seed": 44,
+  "subset_seed": 42,
+  "epochs": 15,
+  "batch_size": 8,
+  "lr": 5e-05,
+  "weight_decay": 0.01,
+  "warmup_ratio": 0.05,
+  "max_grad_norm": 1.0,
+  "patience": 4,
+  "max_len": 160,
+  "max_new_tokens": 160,
+  "num_workers": 2,
+  "eval_batch_size": 32,
+  "val_max": 400,
+  "test_max": 0,
+  "eval_subset_seed": 0,
+  "max_train_steps": 0,
+  "min_train_steps": 0,
+  "no_amp": false,
+  "resume": false,
+  "skip_test": false,
+  "keep_best": false,
+  "gpu": 0,
+  "augmentation_config": {
+    "group": "BD",
+    "description": "Supplementary experiment E1 (designed after the main results): D's stroke-level perturbation, then the full whole-line transformation of B. Both parts are copied unchanged from aug_D_stroke.json and aug_B_global.json; each keeps its own p_apply.",
+    "D": {
+      "group": "D",
+      "description": "Stroke-level augmentation on the online InkML trajectories (inspired by SlA/FgAA; no Bezier fitting, no Bayesian optimization). Sizes are fractions of the line's text-band height. Small strokes (diacritics/dots) only get a tiny shift. Starting values, check with src.aug_preview.",
+      "p_apply": 0.8,
+      "small_stroke_frac": 0.35,
+      "per_stroke_affine": {
+        "p_stroke": 0.5,
+        "rotate_deg": 6.0,
+        "scale": [
+          0.9,
+          1.1
+        ],
+        "shift_frac": 0.03
+      },
+      "control_point_jitter": {
+        "p_stroke": 0.5,
+        "spacing_frac": 0.25,
+        "sigma_frac": 0.03
+      }
+    },
+    "B": {
+      "group": "B",
+      "description": "Global (whole-line) augmentation. Starting values, to be checked with src.aug_preview on TRAIN lines before any training; change only before the main runs and record the final file in Chapter 3.",
+      "p_apply": 0.8,
+      "geometric": {
+        "p": 0.6,
+        "rotate_deg": 1.5,
+        "shear_x_deg": 8.0,
+        "scale_y": [
+          0.9,
+          1.1
+        ],
+        "fill": [
+          0.85,
+          1.0
+        ]
+      },
+      "stroke_width": {
+        "p": 0.3,
+        "range": [
+          1.5,
+          2.6
+        ]
+      },
+      "photometric": {
+        "p": 0.5,
+        "ink_gray": [
+          0,
+          70
+        ],
+        "background_gray": [
+          225,
+          255
+        ],
+        "noise_sigma": [
+          0,
+          6
+        ]
+      }
+    }
+  },
+  "n_train_lines": 4433,
+  "train_subset": {
+    "n_lines": 4433,
+    "n_writers": 106,
+    "n_chars": 298212
+  },
+  "n_val_lines": 400,
+  "n_test_lines": 1634,
+  "normalization": "NFC; whitespace runs -> single space, trimmed; case, punctuation and diacritics kept; Levenshtein sub=ins=del=1; CER over characters, WER over space-separated words",
+  "decoding": "greedy (num_beams=1)",
+  "amp_fp16": true,
+  "mean": [
+    0.5,
+    0.5,
+    0.5
+  ],
+  "std": [
+    0.5,
+    0.5,
+    0.5
+  ],
+  "env": {
+    "python": "3.13.15",
+    "torch": "2.11.0+cu128",
+    "transformers": "5.20.2",
+    "device": "cuda:0",
+    "gpu": "Tesla T4"
+  },
+  "steps_per_epoch": 555,
+  "epochs_effective": 15,
+  "total_steps_planned": 8325
+}

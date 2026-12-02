@@ -1,0 +1,171 @@
+{
+  "n_lines": 1634,
+  "n_correct_lines": 16,
+  "char_edits": 25473,
+  "substitutions": 18694,
+  "insertions": 2524,
+  "deletions": 4255,
+  "substitutions_by_class": {
+    "case_only": 546,
+    "tone_mark": 2102,
+    "vowel_mark": 1090,
+    "tone_and_vowel": 1010,
+    "d_dbar": 107,
+    "other": 13839
+  },
+  "diacritic_related_substitutions": 4309,
+  "diacritic_share_of_all_char_edits": 0.16915950221803477,
+  "top_confusions": [
+    {
+      "ref": "m",
+      "hyp": "n",
+      "count": 317
+    },
+    {
+      "ref": "n",
+      "hyp": "m",
+      "count": 240
+    },
+    {
+      "ref": "n",
+      "hyp": "i",
+      "count": 178
+    },
+    {
+      "ref": "i",
+      "hyp": "n",
+      "count": 137
+    },
+    {
+      "ref": "u",
+      "hyp": "i",
+      "count": 124
+    },
+    {
+      "ref": "i",
+      "hyp": "u",
+      "count": 108
+    },
+    {
+      "ref": "y",
+      "hyp": "g",
+      "count": 101
+    },
+    {
+      "ref": "a",
+      "hyp": "à",
+      "count": 95
+    },
+    {
+      "ref": "u",
+      "hyp": "n",
+      "count": 89
+    },
+    {
+      "ref": "g",
+      "hyp": "y",
+      "count": 86
+    },
+    {
+      "ref": "H",
+      "hyp": "t",
+      "count": 76
+    },
+    {
+      "ref": "c",
+      "hyp": "n",
+      "count": 75
+    },
+    {
+      "ref": "T",
+      "hyp": "t",
+      "count": 73
+    },
+    {
+      "ref": "a",
+      "hyp": "c",
+      "count": 73
+    },
+    {
+      "ref": "d",
+      "hyp": "đ",
+      "count": 73
+    },
+    {
+      "ref": "l",
+      "hyp": "h",
+      "count": 69
+    },
+    {
+      "ref": "i",
+      "hyp": "ư",
+      "count": 69
+    },
+    {
+      "ref": "i",
+      "hyp": "ì",
+      "count": 66
+    },
+    {
+      "ref": "a",
+      "hyp": "i",
+      "count": 66
+    },
+    {
+      "ref": "ắ",
+      "hyp": "ấ",
+      "count": 61
+    },
+    {
+      "ref": "C",
+      "hyp": "c",
+      "count": 61
+    },
+    {
+      "ref": "n",
+      "hyp": "a",
+      "count": 60
+    },
+    {
+      "ref": "n",
+      "hyp": "u",
+      "count": 60
+    },
+    {
+      "ref": "k",
+      "hyp": "h",
+      "count": 60
+    },
+    {
+      "ref": "u",
+      "hyp": "ư",
+      "count": 59
+    },
+    {
+      "ref": "u",
+      "hyp": "a",
+      "count": 59
+    },
+    {
+      "ref": "n",
+      "hyp": "c",
+      "count": 59
+    },
+    {
+      "ref": "ế",
+      "hyp": "ấ",
+      "count": 58
+    },
+    {
+      "ref": "c",
+      "hyp": "i",
+      "count": 57
+    },
+    {
+      "ref": "b",
+      "hyp": "l",
+      "count": 56
+    }
+  ],
+  "rule": "Levenshtein alignment on normalized text (src.metrics), tie-break match/sub > del > ins; classes from Unicode NFD marks, see src/error_analysis.py docstring"
+}

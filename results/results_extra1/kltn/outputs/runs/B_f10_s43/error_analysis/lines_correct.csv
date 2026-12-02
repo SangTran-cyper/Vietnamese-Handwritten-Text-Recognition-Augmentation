@@ -1,0 +1,18 @@
+﻿file,group_id,writer_id,ref,hyp,char_edits,ref_chars,word_edits,ref_words,cer,ngram_seen_ratio,stratum
+20151208_0146_7105_2,tg_0_8,id_0146,thấy nặng nhọc.,thấy nặng nhọc.,0,15,0,3,0.0,,short
+20151209_0143_7398_3,tg_3_7,id_0143,khác.,khác.,0,5,0,1,0.0,,short
+20160518_0151_25432_1,tg_1_6,id_0151,UBND huyện Sông Cầu cấp.,UBND huyện Sông Cầu cấp.,0,24,0,5,0.0,1.0,seen
+20160518_0151_25432_1,tg_3_0,id_0151,Một số người đã xin được giấy phép UBND xã Xuân Hải để đổ đất nâng mặt,Một số người đã xin được giấy phép UBND xã Xuân Hải để đổ đất nâng mặt,0,70,0,17,0.0,1.0,seen
+20160518_0151_25432_1,tg_3_6,id_0151,không thường trú tại xã Xuân Hải.,không thường trú tại xã Xuân Hải.,0,33,0,7,0.0,1.0,seen
+20160518_0157_25311,tg_0_7,id_0157,công việc là công nhân xây dựng.,công việc là công nhân xây dựng.,0,32,0,7,0.0,1.0,seen
+20160518_0160_25433,tg_0_6,id_0160,động giao thông.,động giao thông.,0,16,0,3,0.0,,short
+20160521_0162_28472_1,tg_4_7,id_0162,thông 20).,thông 20).,0,10,0,2,0.0,,short
+20160525_0168_25283_1,tg_1_8,id_0168,trở thành người lượm ve chai...,trở thành người lượm ve chai...,0,31,0,6,0.0,1.0,seen
+20160527_0175_25464_1,tg_4_2,id_0175,"thuận "" hay không "" thỏa thuận ""?","thuận "" hay không "" thỏa thuận ""?",0,33,0,8,0.0,1.0,seen
+20160602_0180_26558_3,tg_3_6,id_0180,ngành công nghiệp.,ngành công nghiệp.,0,18,0,3,0.0,,short
+20160602_0182_25432_1,tg_1_8,id_0182,cấp.,cấp.,0,4,0,1,0.0,,short
+20160603_0186_9244_2,tg_0_5,id_0186,cấp cứu.,cấp cứu.,0,8,0,2,0.0,,short
+20160603_0189_25311,tg_0_7,id_0189,việc là công nhân xây dựng.,việc là công nhân xây dựng.,0,27,0,6,0.0,1.0,seen
+20160604_0196_9244_2,tg_3_0,id_0196,Mùi ói xông nồng nặc.,Mùi ói xông nồng nặc.,0,21,0,5,0.0,1.0,seen
+20160722_0201_26749_2,tg_2_4,LuuHoangPhucHau,khởi tố bị can để điều tra làm rõ nhưng tại sao cơ quan điều tra không,khởi tố bị can để điều tra làm rõ nhưng tại sao cơ quan điều tra không,0,70,0,17,0.0,1.0,seen
+20160722_0202_26749_1,tg_7_3,NguyenDucVanThanh,ông.,ông.,0,4,0,1,0.0,,short
