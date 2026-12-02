@@ -1,0 +1,51 @@
+﻿file,group_id,writer_id,ref,hyp,char_edits,ref_chars,word_edits,ref_words,cer,ngram_seen_ratio,stratum
+20160530_0177_9244_2,tg_1_5,id_0177,mũi thuốc thông tiểu.,nhấn nhưng tên. Sau giải tỏa cơm,25,21,7,4,1.1904761904761905,1.0,seen
+20160518_0156_25302,tg_2_7,id_0156,là thanh niên 20 - 29 tuổi.,mưa quá lớn.,23,27,7,7,0.8518518518518519,1.0,seen
+20160603_0186_9244_2,tg_2_5,id_0186,sàn xe.,rần 2.,4,7,2,2,0.5714285714285714,,short
+20160523_0163_9244_1,tg_0_4,id_0163,"xin cấp cứu... Đó chỉ là một trong hàng ngàn trường hợp "" không nhờ cấp cứu đã... "".","một cấp cứu... từ chỉ có vị trang những này thường hợp "" dương nhữ áp nêu tộc...",29,84,14,19,0.34523809523809523,1.0,seen
+20160530_0178_9244_2,tg_1_4,id_0178,như cái trống hầu. BS Hà vừa chẩn đoán bệnh vừa an ủi và động viên tinh thần.,như cái trống hầm. BS Hà vừa an ủi và đây viên tỉnh thần.,24,77,7,18,0.3116883116883117,1.0,seen
+20160518_0155_25344,tg_1_6,id_0155,"có sự tham gia của các quốc gia, những cuộc đối thoại trực tuyến...","và có sự tham gia, những cuộc đối thoại trực tuyến...",20,67,5,14,0.29850746268656714,1.0,seen
+20151209_0144_7398_2,tg_4_4,id_0144,"biết, nhưng người ta vẫn ơn ớn và vẫn cứ tránh không tiếp xúc với bất cứ ai","biết, nhưng người ta vẫn với đá và vẫn tráng từa xúc với bất hùa",21,75,8,18,0.28,0.0,novel
+20160603_0186_9244_2,tg_1_2,id_0186,"Huệ đem chiếc băng ca đẩy vào nhà có nạn nhân. Người bệnh là một bà cụ lớn tuổi, bị bí tiểu bụng","thực đưa phía băng ca đảy vào nhật có nạn nhất. Người bện bà một hà cụ lớn tuồi, bị bị trưởng",26,96,13,23,0.2708333333333333,1.0,seen
+20160518_0153_25303,tg_1_4,id_0153,dưới mọi hình thức.,chiến mọi hình thức.,5,19,1,4,0.2631578947368421,1.0,seen
+20160603_0192_25272,tg_0_2,id_0192,"bộ tại 6 đường phố chính của khu phố cổ Hội An, đồng thời tổ chức chợ đêm, các","bộ tại 6 đường phố cổ Hội An, đồng thời tổ chức chợ đơn, các",20,78,5,19,0.2564102564102564,1.0,seen
+20160510_0148_25472,tg_2_6,id_0148,cho NH NN & PTNT trung ương.,cho VI HN & PTNT tượng ứng.,7,28,4,7,0.25,1.0,seen
+20160525_0169_25627_2,tg_2_4,id_0169,hoặc tiếp tục ở lại làm việc trong điều kiện khốn cùng như thế. Tất cả chúng tôi đều,hoặc tiếp tục làm việc trong điều kiện khối cùng như thế. Chúng tôi đầu mong,21,84,8,19,0.25,1.0,seen
+20151209_0144_7398_1,tg_0_5,id_0144,"đến trường "". Nghẹn ngào, bà chỉ xuống hội trường, nơi đứa cháu gái 9 tuổi",""" đó trường "". Nghị ngoày, bà chỉ cuốn xuống hội trường, nơi đưa chái gái 9 tỉch",18,74,8,16,0.24324324324324326,0.0,novel
+20160603_0186_9244_2,tg_1_4,id_0186,Chi tiêm một mũi thuốc thông tiểu.,khi trên mủi thuốc thông tiểu.,8,34,4,7,0.23529411764705882,1.0,seen
+20160510_0148_25472,tg_2_3,id_0148,"kèm với những dự án đầu tư hoặc kinh doanh cụ thể. Tuy nhiên, khi HĐXX hỏi kỹ về",kiếm những dự án đầu tư hoại hạnh doanh cụ thể tuy nhiên. Như HĐXX hỏi hãy về,18,80,9,19,0.225,1.0,seen
+20151209_0144_7398_2,tg_0_4,id_0144,ruộng lúa và nhà cổ hấp dẫn du khách. Nhà anh Diên cũng ở trên một con đường,ruộng hóa và nhà cổ hấp dân cho thanh : Nhà anh Diên cũng A5 một con đường,17,76,7,18,0.2236842105263158,0.0,novel
+20151209_0144_7398_2,tg_4_5,id_0144,trong gia đình này. Sự cô lập đã đẩy gia đình anh Diên vào tình,trong gia đình này. Bị cơ liệt đã đấy gia đình anh ưu vào từ,14,63,6,15,0.2222222222222222,0.0,novel
+20151209_0144_7398_2,tg_3_2,id_0144,"chúng đang chứa một thằng cu nhiễm HIV "". Hằng ngày anh Diên phải rời nhà thật sớm","đang chứa một thắng au nhiễm HĐD "". Hằng ngày anh Dân phải vì nhà thật khi",18,82,7,18,0.21951219512195122,0.0,novel
+20151209_0145_7276_1,tg_2_6,id_0145,""" Để nó phát ra tiếng động khi chim dính ấy mà "" - vừa nói ông H.",""" Để nó phát ra tống động khi chùm nó chính ấy mà "" cừa nói ôngt",14,65,8,18,0.2153846153846154,0.0,novel
+20151209_0144_7398_1,tg_0_6,id_0144,đang vô tư đứng bên cửa sổ nhìn xuống sông Hàn...,trong vô tư đứng bên cửa sẽ nhìn xuống rộng thìm...,10,49,4,11,0.20408163265306123,0.0,novel
+20151209_0143_7398_3,tg_3_7,id_0143,khác.,khúc.,1,5,1,1,0.2,,short
+20151209_0144_7398_1,tg_2_5,id_0144,nhiễm HIV học chung với bọn trẻ. Làm sao mà tránh được chuyện lây,bị nhẩn HĐV bạc chung với bạn trẻ. Làm sao mà tránh được chuyện lòng,13,65,6,14,0.2,0.0,novel
+20160526_0172_9129_1,tg_2_6,id_0172,ngàn rừng núi Trường Sơn.,ngàn núi Trường Sơn.,5,25,1,5,0.2,1.0,seen
+20160504_0147_25627_3,tg_2_0,id_0147,"Ông Tuấn Anh nói : "" Lỗi không của riêng ai, đây là rủi ro trong làm ăn công ty","Ông Nguyễn Tuấn Anh nói : "" Nỗi không của riêng ai, đây là rủi ro trong công ty",15,79,4,20,0.189873417721519,1.0,seen
+20160523_0165_25464_1,tg_2_7,id_0165,"địa chính gốc, còn "" cửa "" ở cấp huyện chỉ giữ các bản sao.","đạ chính góc, còn "" của"" ở cấp huyện chỉ được giờ các bản sao.",11,59,6,15,0.1864406779661017,0.5,seen
+20151209_0144_7398_2,tg_0_1,id_0144,mồ côi phải gánh bản án quá nặng này! Hôm chúng tôi về xã Hòa Châu tìm,mời côi phải giám ăn quá mặng này! Hôm chúng tôi về xả Hòa khâu tìm,13,70,7,17,0.18571428571428572,0.0,novel
+20160530_0178_9244_2,tg_2_6,id_0178,"kịp nữa, cụ đã ói tràn ra sàn xe.","kịp mữa, cụ đã ói ra sàn xe.",6,33,2,9,0.18181818181818182,1.0,seen
+20160518_0159_25475,tg_0_0,id_0159,TP.HCM : vay 500 tỉ đồng triển khai gấp các dự án cấp nước. UBND TP.HCM vừa đề,TP.HCM : vay 500 tỉ đồng trẫn khai gốp các dự án cấp nước. UBND TP. Hỗ Chú Minh mùa đề,14,78,7,18,0.1794871794871795,1.0,seen
+20151209_0144_7398_1,tg_0_4,id_0144,"ngủi : "" Tôi cầu mong Nhà nước, cầu xin mọi người hãy làm gì giúp cháu tôi được","ngủi "" Tôi mong Nhà nước, cầu tư nợi người thấy làm gì giúp chái tôi được",14,79,6,19,0.17721518987341772,0.0,novel
+20151208_0146_7105_1,tg_3_7,id_0146,"đáp ơn tôi rồi "".","đáp chị tôi rồi "".",3,17,1,5,0.17647058823529413,0.0,novel
+20151209_0143_7398_3,tg_4_6,id_0143,"hiểu đúng về đại dịch HIV chứ đừng kỳ thị và chạy trốn "".",hiểu đúng về đại dịch Hệ Với đồng bè thị và chạy trốn.,10,57,6,14,0.17543859649122806,0.0,novel
+20151209_0144_7398_2,tg_1_1,id_0144,""" Sự kỳ thị thật là khủng khiếp và đau lòng. Nó làm tôi đau đớn y như",""" Sự kỳ thị thật là rụng nhấp và đau lòng. Nó làm tôi đau đến nghiệ",12,69,5,18,0.17391304347826086,0.0,novel
+20151209_0144_7398_1,tg_1_3,id_0144,"trẻ là bộ đội đã nhiễm HIV và chết cách đây bảy năm. Bốn năm sau, con gái bà cũng","đã bộ nhiễm HĐV và chết cách đây bảy năm. Bốn năm sau, con gái bà cũng",14,81,5,20,0.1728395061728395,0.0,novel
+20151209_0144_7398_2,tg_3_8,id_0144,truyền của HIV và cách phòng tránh.,"truyền của HSS và cách, những trách.",6,35,4,7,0.17142857142857143,0.0,novel
+20160603_0187_25283_2,tg_1_5,id_0187,đã sắm sửa cho mình được một ít vật dụng.,đã sắm sửa cho mình một số vật dụng.,7,41,2,10,0.17073170731707318,0.0,novel
+20151209_0145_7276_2,tg_3_4,id_0145,"khá đủ tiện nghi sinh hoạt như : tivi, cassette... Chỉ tính","Khá đủ tận nghi sinh hoạt như : tivi, cược đe... Chủ tính",10,59,5,12,0.1694915254237288,0.0,novel
+20151208_0146_7105_2,tg_4_3,id_0146,"Tre), Chợ Gạo (Tiền Giang)... các ông vẫn khăn gói lên đường làm giúp mà","Trẻ), chơ sao (tiền Giang)... các ông vẫn khăn gối lên đường làm gình vào",12,72,7,15,0.16666666666666666,0.0,novel
+20160518_0159_25475,tg_0_4,id_0159,Công ty Cấp nước TP được ủy quyền ký hợp đồng tín dụng nhận vốn vay.,Công ty Cấp nước TP được ủy quyền ký hộp đồng túc dụng vay vốn.,11,68,5,16,0.16176470588235295,1.0,seen
+20151209_0143_7398_3,tg_1_6,id_0143,lây nhiễm cho đứa con 18 tháng.,công nhiểm cho đứa con 18 tháng.,5,31,2,7,0.16129032258064516,0.0,novel
+20151209_0144_7398_2,tg_4_2,id_0144,chặt nhưng chưa có kết luận cháu bé 24 tháng tuổi này cũng nhiễm HIV.,chặt nhưng chưa có hết hoạn chánh bé 24 tháng tuổi này cũng bị nhiễm HĐ.,11,69,5,15,0.15942028985507245,0.1667,novel
+20160604_0193_25627_3,tg_3_1,id_0193,"này đến kinh hoàng khác. Cứ lấy chân đạp trên nền đất để biết rất thật rằng đây là VN "".",nay đến kinh hoàng khác. Cứ lấy chân đạo trên nền đất để biết sắt thật đây là với,14,88,6,21,0.1590909090909091,1.0,seen
+20151209_0143_7398_3,tg_5_3,id_0143,bệnh. Cứ cái cách tuyên truyền phòng chống HIV ì ạch và sai lầm,bệnh. Cứ cới cách tuyên truyền phòng chống HĐXX vịch và xã lầm,10,63,5,14,0.15873015873015872,0.0,novel
+20151209_0145_7276_1,tg_0_3,id_0145,"trong mỗi bữa ăn của người dân đảo Cát Bà (Cát Hải, Hải Phòng).","trong mỗi biển ăn của người dân đảo (át bà (Tất Bà, Hải Phòng).",10,63,5,14,0.15873015873015872,0.0,novel
+20160521_0162_28472_1,tg_4_0,id_0162,"Phải chăng liều thuốc chưa đủ đô nên sai phạm ở đây lại tiếp diễn? Bên trên, hai CSGT và các cò",Phải chăng liều thuốc chưa để đô nên sai phạm ở đây vẫn tiếp diễn? hai CSGT và các có,15,95,5,22,0.15789473684210525,1.0,seen
+20151209_0144_7398_2,tg_4_3,id_0144,Chuyện HIV lây nhiễm theo ba đường nào bây giờ dân xã Hòa Châu ai cũng,chuyện HềV lãy nhẫn theo bao đường nào bây giờ dân xã Hòa châu của cũng,11,70,7,16,0.15714285714285714,0.0,novel
+20151209_0144_7398_2,tg_1_5,id_0144,mang thai. Rồi em dâu tôi sinh con mới được hai tháng cũng chết.,may thui. Rồi sau dân tôi sinh em mới được hai tháng cũng chết.,10,64,5,14,0.15625,0.0,novel
+20151209_0143_7398_3,tg_2_4,id_0143,"quận, nơi không ai biết cô là sản phụ HIV. Một ca sinh bình thường. Tuy",quận nơi không an biết cô là sân phụ HộV. Một xe sinh là khi thường. Tuy,11,71,7,16,0.15492957746478872,0.0,novel
+20160603_0187_25283_2,tg_2_5,id_0187,miếng tôn vụn còn in dấu vôi vữa ở các công trình để ở tạm.,miểng tôn vụn còn ít chấu với vữa ở các công trình để có tạm,9,59,6,15,0.15254237288135594,0.0,novel
+20160523_0163_9244_1,tg_3_2,id_0163,"ca cấp cứu. BS Tuyết Mai cho biết khoa gồm 12 BS, 22 ĐDV, sáu lái xe với 10 xe cấp cứu","ca cấp cứu. BS Tuyết Mai cho luất khoa gồm 12 - 2003, HĐND, sáu lái xe với 10 xe cấp cứu",13,86,4,22,0.1511627906976744,1.0,seen
+20151209_0143_7398_3,tg_4_4,id_0143,HIV đã đẩy cộng đồng lâm vào cuộc chiến với kẻ thù giấu mặt - thạc sĩ Chu,Họi Và đẩy cộng đồng lâm vào cuộc chứa với lũ thù giấu mặt - thục sẽ Chu,11,73,6,18,0.1506849315068493,0.0,novel

@@ -1,0 +1,14 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/478 [00:00<?, ?it/s]Loading weights:  46%|████▌     | 218/478 [00:00<00:00, 2173.34it/s]Loading weights: 100%|██████████| 478/478 [00:00<00:00, 2535.70it/s]
+[transformers] [1mVisionEncoderDecoderModel LOAD REPORT[0m from: microsoft/trocr-base-handwritten
+Key                         | Status  | 
+----------------------------+---------+-
+encoder.pooler.dense.bias   | MISSING | 
+encoder.pooler.dense.weight | MISSING | 
+
+Notes:
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+/kaggle/working/kltn/src/train.py:189: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  scaler.step(opt); scaler.update(); sched.step()
+{"epoch": 0, "step": 20, "train_loss": 8.294562315940857, "val_loss": 4.494875907897949, "val_cer_micro": 2.387288977159881, "val_wer_micro": 2.3204301075268816, "val_cer_macro": 6.408334687512475, "val_wer_macro": 4.160251934571062, "val_cer_novel": 3.525252525252525, "val_cer_seen": 2.1607142857142856, "n_val": 32, "val_ref_chars": 2014, "val_ref_words": 465, "lr": 3.7037037037037037e-05, "sec_train": 13.5, "sec_epoch": 45.4}
+DONE {"best_val_cer_micro": 2.387288977159881, "epochs_run": 1, "stopped": "max_train_steps (smoke test)", "peak_gpu_mem_gb": 9.57, "test_cer_micro": 1.9566929133858268, "test_wer_micro": 1.9423791821561338, "sec_total": 143.6}

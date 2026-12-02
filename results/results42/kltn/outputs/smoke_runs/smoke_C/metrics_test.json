@@ -1,0 +1,47 @@
+{
+  "all": {
+    "n_samples": 32,
+    "n_empty_refs": 0,
+    "ref_chars": 2286,
+    "ref_words": 538,
+    "char_edits": 4995,
+    "word_edits": 538,
+    "cer_micro": 2.1850393700787403,
+    "wer_micro": 1.0,
+    "cer_macro": 2.243196553677055,
+    "wer_macro": 1.0,
+    "normalization": "NFC; whitespace runs -> single space, trimmed; case, punctuation and diacritics kept; Levenshtein sub=ins=del=1; CER over characters, WER over space-separated words"
+  },
+  "novel": {
+    "n_samples": 8,
+    "n_empty_refs": 0,
+    "ref_chars": 517,
+    "ref_words": 123,
+    "char_edits": 1250,
+    "word_edits": 123,
+    "cer_micro": 2.4177949709864603,
+    "wer_micro": 1.0,
+    "cer_macro": 2.500470648821168,
+    "wer_macro": 1.0,
+    "normalization": "NFC; whitespace runs -> single space, trimmed; case, punctuation and diacritics kept; Levenshtein sub=ins=del=1; CER over characters, WER over space-separated words"
+  },
+  "seen": {
+    "n_samples": 24,
+    "n_empty_refs": 0,
+    "ref_chars": 1769,
+    "ref_words": 415,
+    "char_edits": 3745,
+    "word_edits": 415,
+    "cer_micro": 2.117015262860373,
+    "wer_micro": 1.0,
+    "cer_macro": 2.157438521962351,
+    "wer_macro": 1.0,
+    "normalization": "NFC; whitespace runs -> single space, trimmed; case, punctuation and diacritics kept; Levenshtein sub=ins=del=1; CER over characters, WER over space-separated words"
+  },
+  "n_lines": 32,
+  "n_novel": 8,
+  "n_seen": 24,
+  "n_short": 0,
+  "strata_rule": "4-gram share vs full train text; seen if >= 0.5, novel if < 0.5, short if fewer than 4 words",
+  "test_loss": 4.473793983459473
+}

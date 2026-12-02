@@ -1,0 +1,10 @@
+{
+  "status": "completed",
+  "best_val_cer_micro": 2.387288977159881,
+  "epochs_run": 1,
+  "stopped": "max_train_steps (smoke test)",
+  "peak_gpu_mem_gb": 9.57,
+  "test_cer_micro": 1.9566929133858268,
+  "test_wer_micro": 1.9423791821561338,
+  "sec_total": 143.6
+}
