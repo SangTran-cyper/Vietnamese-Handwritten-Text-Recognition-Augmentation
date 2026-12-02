@@ -1,0 +1,159 @@
+﻿file,group_id,writer_id,ref,hyp,char_edits,ref_chars,word_edits,ref_words,cer,ngram_seen_ratio,stratum
+20151208_0146_7105_1,tg_1_1,id_0146,đến việc giúp những gia đình nghèo sống trong cảnh nhà dột cột xiêu bằng,đến việc giúp những gia đình nghèo sống trong cảnh nhà dột cột xiêu bằng,0,72,0,15,0.0,0.0,novel
+20151208_0146_7105_1,tg_1_5,id_0146,"còn lo cái ăn, cái mặc, sắm sửa trong gia đình "".","còn lo cái ăn, cái mặc, sắm sửa trong gia đình "".",0,49,0,12,0.0,0.1111,novel
+20151208_0146_7105_1,tg_3_1,id_0146,"Triệu, Châu Thành, ông vừa cất cho căn nhà tình thương vào tháng 8 - 2003.","Triệu, Châu Thành, ông vừa cất cho căn nhà tình thương vào tháng 8 - 2003.",0,74,0,16,0.0,0.0,novel
+20151208_0146_7105_2,tg_0_8,id_0146,thấy nặng nhọc.,thấy nặng nhọc.,0,15,0,3,0.0,,short
+20151208_0146_7105_2,tg_2_0,id_0146,"Và cũng lắm lúc sắp đến ngày giao nhà nhưng chưa mua được cây,","Và cũng lắm lúc sắp đến ngày giao nhà nhưng chưa mua được cây,",0,62,0,14,0.0,0.0,novel
+20151208_0146_7105_2,tg_3_7,id_0146,trong xã.,trong xã.,0,9,0,2,0.0,,short
+20151208_0146_7105_2,tg_4_7,id_0146,giúp.,giúp.,0,5,0,1,0.0,,short
+20151209_0143_7398_3,tg_3_7,id_0143,khác.,khác.,0,5,0,1,0.0,,short
+20151209_0145_7276_1,tg_5_3,id_0145,bỏ vào bao.,bỏ vào bao.,0,11,0,3,0.0,,short
+20151209_0145_7276_2,tg_4_3,id_0145,như chính quyền các xã đều không có động tĩnh gì. Ông Bùi,như chính quyền các xã đều không có động tĩnh gì. Ông Bùi,0,57,0,13,0.0,0.0,novel
+20151209_0145_7276_2,tg_4_6,id_0145,tổ chức tịch thu của những người bán rong trên đường hoặc,tổ chức tịch thu của những người bán rong trên đường hoặc,0,57,0,12,0.0,0.0,novel
+20151209_0145_7276_2,tg_5_4,id_0145,hay không?,hay không?,0,10,0,2,0.0,,short
+20160504_0147_25627_3,tg_1_3,id_0147,trong khi những lao động đang chờ đợi ngoài hành lang tại chi nhánh của công ty,trong khi những lao động đang chờ đợi ngoài hành lang tại chi nhánh của công ty,0,79,0,17,0.0,1.0,seen
+20160504_0147_25627_3,tg_2_7,id_0147,đến cửa khẩu An Giang.,đến cửa khẩu An Giang.,0,22,0,5,0.0,1.0,seen
+20160510_0148_25472,tg_1_4,id_0148,là quyết định đối với các khoản vay NH.,là quyết định đối với các khoản vay NH.,0,39,0,9,0.0,1.0,seen
+20160517_0149_9539_2,tg_1_6,id_0149,tự nguyện đóng góp.,tự nguyện đóng góp.,0,19,0,4,0.0,1.0,seen
+20160517_0149_9539_2,tg_3_7,id_0149,ra công đóng...,ra công đóng...,0,15,0,3,0.0,,short
+20160517_0149_9539_2,tg_5_6,id_0149,"góp của vào các chương trình của địa phương như làm cầu, đường giao thông","góp của vào các chương trình của địa phương như làm cầu, đường giao thông",0,73,0,15,0.0,1.0,seen
+20160518_0151_25432_1,tg_0_3,id_0151,"đường Qui Nhơn - Sông Cầu vừa bắt đầu manh nha hình thành, nhiều người có","đường Qui Nhơn - Sông Cầu vừa bắt đầu manh nha hình thành, nhiều người có",0,73,0,16,0.0,1.0,seen
+20160518_0151_25432_1,tg_1_2,id_0151,người dân từ thành phố Qui Nhơn (Bình Định) và huyện Sông Cầu (Phú Yên) đã được,người dân từ thành phố Qui Nhơn (Bình Định) và huyện Sông Cầu (Phú Yên) đã được,0,79,0,17,0.0,1.0,seen
+20160518_0151_25432_1,tg_1_4,id_0151,UB ngày 5 - 10 - 2000 của UBND tỉnh Phú Yên. Thủ tục quan trọng nhất cũng được,UB ngày 5 - 10 - 2000 của UBND tỉnh Phú Yên. Thủ tục quan trọng nhất cũng được,0,78,0,19,0.0,1.0,seen
+20160518_0151_25432_1,tg_1_5,id_0151,"hoàn tất, đó là giấy chứng nhận quyền sử dụng đất, còn gọi là sổ đỏ, đã được","hoàn tất, đó là giấy chứng nhận quyền sử dụng đất, còn gọi là sổ đỏ, đã được",0,76,0,18,0.0,1.0,seen
+20160518_0151_25432_1,tg_2_1,id_0151,tư theo phương thức chuyển giao quyền sử dụng đất xây dựng nhà ở. Thực chất,tư theo phương thức chuyển giao quyền sử dụng đất xây dựng nhà ở. Thực chất,0,75,0,16,0.0,1.0,seen
+20160518_0151_25432_1,tg_2_3,id_0151,cho UBND huyện Sông Cầu thực hiện. Sơ đồ qui hoạch được chính quyền sở tại công,cho UBND huyện Sông Cầu thực hiện. Sơ đồ qui hoạch được chính quyền sở tại công,0,79,0,17,0.0,1.0,seen
+20160518_0151_25432_1,tg_2_4,id_0151,"bố công khai, hiện vẫn được dựng công khai cách trụ sở UBND xã Xuân Hải","bố công khai, hiện vẫn được dựng công khai cách trụ sở UBND xã Xuân Hải",0,71,0,16,0.0,1.0,seen
+20160518_0151_25432_1,tg_2_5,id_0151,"khoảng 2 km. Sau khi hoàn tất thủ tục, thời gian qua một số chủ sở hữu","khoảng 2 km. Sau khi hoàn tất thủ tục, thời gian qua một số chủ sở hữu",0,70,0,17,0.0,1.0,seen
+20160518_0151_25432_1,tg_2_6,id_0151,đất ở đã đầu tư thuê nâng cấp mặt bằng xây dựng nền móng.,đất ở đã đầu tư thuê nâng cấp mặt bằng xây dựng nền móng.,0,57,0,14,0.0,1.0,seen
+20160518_0151_25432_1,tg_3_2,id_0151,"huyện Sông Cầu lại không trả lời dứt khoát, cứ hẹn lần hẹn lữa về việc sẽ","huyện Sông Cầu lại không trả lời dứt khoát, cứ hẹn lần hẹn lữa về việc sẽ",0,73,0,17,0.0,1.0,seen
+20160518_0151_25432_1,tg_3_6,id_0151,không thường trú tại xã Xuân Hải.,không thường trú tại xã Xuân Hải.,0,33,0,7,0.0,1.0,seen
+20160518_0151_25432_1,tg_4_4,id_0151,chính quyền tỉnh Phú Yên thông báo một cách khá lạnh lùng : thực hiện thông báo,chính quyền tỉnh Phú Yên thông báo một cách khá lạnh lùng : thực hiện thông báo,0,79,0,17,0.0,1.0,seen
+20160518_0151_25432_1,tg_4_6,id_0151,hộ dân ngoài xã Xuân Hải.,hộ dân ngoài xã Xuân Hải.,0,25,0,6,0.0,1.0,seen
+20160518_0151_25432_1,tg_5_0,id_0151,Sự việc nói trên đã gây bất bình cho hàng trăm hộ dân có đất ở,Sự việc nói trên đã gây bất bình cho hàng trăm hộ dân có đất ở,0,62,0,16,0.0,1.0,seen
+20160518_0151_25432_1,tg_5_1,id_0151,"mua tại khu dân cư mới Xuân Hải, gây nên kiện cáo kéo dài.","mua tại khu dân cư mới Xuân Hải, gây nên kiện cáo kéo dài.",0,58,0,14,0.0,1.0,seen
+20160518_0152_25475,tg_1_2,id_0152,suất 300.000 m3 / ngày và dự kiến cấp nước trước ngày 30 - 4 - 2004. Bên,suất 300.000 m3 / ngày và dự kiến cấp nước trước ngày 30 - 4 - 2004. Bên,0,72,0,18,0.0,1.0,seen
+20160518_0152_25475,tg_1_5,id_0152,"đông để tiếp nhận thêm 600.000 m3 / ngày, nâng tổng số nước cấp từ","đông để tiếp nhận thêm 600.000 m3 / ngày, nâng tổng số nước cấp từ",0,66,0,15,0.0,1.0,seen
+20160518_0154_25288,tg_0_8,id_0154,"vực) để có cơ sở quản lý giá; quản lý khâu cung ứng, sử dụng","vực) để có cơ sở quản lý giá; quản lý khâu cung ứng, sử dụng",0,60,0,15,0.0,1.0,seen
+20160518_0154_25288,tg_0_10,id_0154,thuốc...,thuốc...,0,8,0,1,0.0,,short
+20160518_0155_25344,tg_0_5,id_0155,"và chưa thành công, chỉ rõ những cách tiếp cận thực sự có hiệu quả trong giảm","và chưa thành công, chỉ rõ những cách tiếp cận thực sự có hiệu quả trong giảm",0,77,0,17,0.0,1.0,seen
+20160518_0157_25311,tg_0_1,id_0157,"Thương mại xuất nhập khẩu Bình Phước, từ ngày 17 - 3 - 2004 đến nay","Thương mại xuất nhập khẩu Bình Phước, từ ngày 17 - 3 - 2004 đến nay",0,67,0,16,0.0,1.0,seen
+20160518_0157_25311,tg_0_7,id_0157,công việc là công nhân xây dựng.,công việc là công nhân xây dựng.,0,32,0,7,0.0,1.0,seen
+20160518_0157_25311,tg_1_0,id_0157,"Tuy nhiên theo các lao động này, bảy tháng qua họ chỉ có việc làm ít ngày","Tuy nhiên theo các lao động này, bảy tháng qua họ chỉ có việc làm ít ngày",0,73,0,17,0.0,0.9286,seen
+20160519_0161_9129_2,tg_0_3,id_0161,"vẫn chưa hết bàng hoàng kể lại : "" Lúc đó khoảng 23 g 30, đa số anh em còn","vẫn chưa hết bàng hoàng kể lại : "" Lúc đó khoảng 23 g 30, đa số anh em còn",0,74,0,20,0.0,1.0,seen
+20160519_0161_9129_2,tg_1_4,id_0161,"trôi và vùi lấp... "". Bãi dựng trại rộng chừng 1 ha nay đã gần như","trôi và vùi lấp... "". Bãi dựng trại rộng chừng 1 ha nay đã gần như",0,66,0,16,0.0,1.0,seen
+20160519_0161_9129_2,tg_1_6,id_0161,những cây rừng lớn nhỏ.,những cây rừng lớn nhỏ.,0,23,0,5,0.0,1.0,seen
+20160519_0161_9129_2,tg_3_4,id_0161,"cũng không cầm được xúc động : "" Dù có một số người bị chấn thương,","cũng không cầm được xúc động : "" Dù có một số người bị chấn thương,",0,67,0,16,0.0,1.0,seen
+20160519_0161_9129_2,tg_4_0,id_0161,"Tôi giở bản danh sách mà ông Quyền trao ra xem, thì ra trong số 19","Tôi giở bản danh sách mà ông Quyền trao ra xem, thì ra trong số 19",0,66,0,16,0.0,1.0,seen
+20160519_0161_9129_2,tg_4_3,id_0161,"buông xuống "" thung lũng vàng "", mái lều vĩnh biệt của những người","buông xuống "" thung lũng vàng "", mái lều vĩnh biệt của những người",0,66,0,14,0.0,1.0,seen
+20160519_0161_9129_2,tg_4_4,id_0161,đào vàng bất hạnh phần phật trước ngọn gió từ hướng rừng thổi tới,đào vàng bất hạnh phần phật trước ngọn gió từ hướng rừng thổi tới,0,65,0,14,0.0,1.0,seen
+20160519_0161_9129_2,tg_4_7,id_0161,vĩnh biệt những đồng đội vắn số của mình.,vĩnh biệt những đồng đội vắn số của mình.,0,41,0,9,0.0,1.0,seen
+20160519_0161_9129_2,tg_5_0,id_0161,"Cái bếp nhỏ, mẹ ơi...","Cái bếp nhỏ, mẹ ơi...",0,21,0,5,0.0,1.0,seen
+20160521_0162_28472_1,tg_2_5,id_0162,rộng.,rộng.,0,5,0,1,0.0,,short
+20160521_0162_28472_1,tg_3_4,id_0162,"Nhưng sau đó, vụ án đã không được đưa ra xét xử. Sai phạm tại trạm 20 được","Nhưng sau đó, vụ án đã không được đưa ra xét xử. Sai phạm tại trạm 20 được",0,74,0,18,0.0,1.0,seen
+20160521_0162_28472_1,tg_4_7,id_0162,thông 20).,thông 20).,0,10,0,2,0.0,,short
+20160523_0164_9415_3,tg_2_5,id_0164,nhu cầu.,nhu cầu.,0,8,0,2,0.0,,short
+20160523_0165_25464_1,tg_3_1,id_0165,khi các đồng chí ở huyện phát biểu thì lại bảo phải đẩy mạnh cho,khi các đồng chí ở huyện phát biểu thì lại bảo phải đẩy mạnh cho,0,64,0,15,0.0,1.0,seen
+20160523_0165_25464_1,tg_3_5,id_0165,trường hợp thuộc thẩm quyền quyết định của UBND cấp huyện là,trường hợp thuộc thẩm quyền quyết định của UBND cấp huyện là,0,60,0,12,0.0,1.0,seen
+20160523_0165_25464_1,tg_4_3,id_0165,"thuận ""?","thuận ""?",0,8,0,2,0.0,,short
+20160524_0166_9415_2,tg_2_4,id_0166,thứ họ đã tìm được ngày hôm trước và lại chia địa bàn để tiếp tục.,thứ họ đã tìm được ngày hôm trước và lại chia địa bàn để tiếp tục.,0,66,0,16,0.0,1.0,seen
+20160524_0167_25464_1,tg_0_2,id_0167,vi phạm kèm hình thức xử lý kỷ luật đối với người quản lý đã được,vi phạm kèm hình thức xử lý kỷ luật đối với người quản lý đã được,0,65,0,16,0.0,1.0,seen
+20160524_0167_25464_1,tg_0_6,id_0167,đã nhấn mạnh như vậy tại hội nghị góp ý dự thảo nghị định hướng dẫn,đã nhấn mạnh như vậy tại hội nghị góp ý dự thảo nghị định hướng dẫn,0,67,0,16,0.0,1.0,seen
+20160524_0167_25464_1,tg_1_2,id_0167,"tục ngoài qui định, gây phiền hà cho người dân "", "" từ chối hoặc không thực hiện thủ tục hành","tục ngoài qui định, gây phiền hà cho người dân "", "" từ chối hoặc không thực hiện thủ tục hành",0,93,0,21,0.0,0.6111,seen
+20160524_0167_25464_1,tg_2_5,id_0167,bản sao.,bản sao.,0,8,0,2,0.0,,short
+20160524_0167_25464_1,tg_3_5,id_0167,"nghiệp "".","nghiệp "".",0,9,0,2,0.0,,short
+20160525_0168_25283_1,tg_0_4,id_0168,"thành một người bị họ tộc, bạn bè, người thân ngờ vực; bị mất công ăn việc","thành một người bị họ tộc, bạn bè, người thân ngờ vực; bị mất công ăn việc",0,74,0,17,0.0,1.0,seen
+20160525_0168_25283_1,tg_0_5,id_0168,"làm. Lận đận vì bài báo. Cũng như số phận của vợ chồng anh Đại, những","làm. Lận đận vì bài báo. Cũng như số phận của vợ chồng anh Đại, những",0,69,0,16,0.0,1.0,seen
+20160525_0168_25283_1,tg_0_6,id_0168,công nhân đứng ra tố cáo tiêu cực ở đường liên cảng A5 ngày xưa,công nhân đứng ra tố cáo tiêu cực ở đường liên cảng A5 ngày xưa,0,63,0,15,0.0,1.0,seen
+20160525_0168_25283_1,tg_1_2,id_0168,nhân 20 người đó còn bám trụ lại ở Sài Gòn. Ngồi với chúng tôi anh,nhân 20 người đó còn bám trụ lại ở Sài Gòn. Ngồi với chúng tôi anh,0,66,0,16,0.0,1.0,seen
+20160525_0168_25283_1,tg_1_8,id_0168,trở thành người lượm ve chai...,trở thành người lượm ve chai...,0,31,0,6,0.0,1.0,seen
+20160525_0168_25283_1,tg_2_7,id_0168,"nhơ này "".","nhơ này "".",0,10,0,3,0.0,,short
+20160525_0170_25463,tg_2_6,id_0170,được cơ quan chức năng tiếp tục điều tra làm rõ.,được cơ quan chức năng tiếp tục điều tra làm rõ.,0,48,0,11,0.0,1.0,seen
+20160525_0171_25288,tg_0_4,id_0171,hơn khi xuất khẩu đi một số nơi trong khu vực như Hong Kong,hơn khi xuất khẩu đi một số nơi trong khu vực như Hong Kong,0,59,0,14,0.0,1.0,seen
+20160525_0171_25288,tg_0_9,id_0171,ở các nước trong khu vực) để có cơ sở quản lý giá; quản lý khâu,ở các nước trong khu vực) để có cơ sở quản lý giá; quản lý khâu,0,63,0,16,0.0,1.0,seen
+20160526_0172_9129_1,tg_1_3,id_0172,"vốn cũng là công nhân đào vàng - đang tiếp tục công việc của họ. "" Chúng tôi đang","vốn cũng là công nhân đào vàng - đang tiếp tục công việc của họ. "" Chúng tôi đang",0,81,0,19,0.0,1.0,seen
+20160526_0172_9129_1,tg_2_2,id_0172,áo quan giữa cảnh tử biệt sinh ly đầy những đoạn trường này nhưng vẫn buồn,áo quan giữa cảnh tử biệt sinh ly đầy những đoạn trường này nhưng vẫn buồn,0,74,0,16,0.0,1.0,seen
+20160526_0172_9129_1,tg_3_1,id_0172,chuyển được một xác. 40 km từ bãi Phước Thành ra đây phải đi suốt một ngày,chuyển được một xác. 40 km từ bãi Phước Thành ra đây phải đi suốt một ngày,0,74,0,17,0.0,1.0,seen
+20160526_0172_9129_1,tg_3_5,id_0172,"nhân, người đứng nhìn những bạn bè mình ở "" nhà vĩnh biệt "", người lê la","nhân, người đứng nhìn những bạn bè mình ở "" nhà vĩnh biệt "", người lê la",0,72,0,17,0.0,1.0,seen
+20160526_0172_9129_1,tg_4_4,id_0172,"trại số 4 đi, vùi lấp anh em.","trại số 4 đi, vùi lấp anh em.",0,29,0,8,0.0,1.0,seen
+20160527_0173_25432_1,tg_0_4,id_0173,"thành, nhiều người có thông tin sớm nhất về việc giao đất ở tại khu qui","thành, nhiều người có thông tin sớm nhất về việc giao đất ở tại khu qui",0,71,0,16,0.0,1.0,seen
+20160527_0173_25432_1,tg_0_5,id_0173,"hoạch dân cư mới tại xã Xuân Hải, huyện Sông Cầu, tỉnh Phú Yên.","hoạch dân cư mới tại xã Xuân Hải, huyện Sông Cầu, tỉnh Phú Yên.",0,63,0,14,0.0,1.0,seen
+20160527_0173_25432_1,tg_1_3,id_0173,đã được UBND huyện Sông Cầu xem xét và ra quyết định cấp đất theo,đã được UBND huyện Sông Cầu xem xét và ra quyết định cấp đất theo,0,65,0,15,0.0,1.0,seen
+20160527_0173_25432_1,tg_1_4,id_0173,quyết định số 2554 / QĐ - UB ngày 5 - 10 - 2000 của UBND tỉnh Phú Yên. Thủ,quyết định số 2554 / QĐ - UB ngày 5 - 10 - 2000 của UBND tỉnh Phú Yên. Thủ,0,74,0,20,0.0,1.0,seen
+20160527_0173_25432_1,tg_2_0,id_0173,"Được biết, dự án qui hoạch phát triển khu dân cư mới tại xã Xuân Hải được","Được biết, dự án qui hoạch phát triển khu dân cư mới tại xã Xuân Hải được",0,73,0,17,0.0,1.0,seen
+20160527_0173_25432_1,tg_2_1,id_0173,đầu tư theo phương thức chuyển giao quyền sử dụng đất xây dựng nhà ở. Thực,đầu tư theo phương thức chuyển giao quyền sử dụng đất xây dựng nhà ở. Thực,0,74,0,16,0.0,1.0,seen
+20160527_0173_25432_1,tg_2_2,id_0173,chất là đổi đất lấy hạ tầng. Dự án này đã được UBND tỉnh Phú Yên phê duyệt,chất là đổi đất lấy hạ tầng. Dự án này đã được UBND tỉnh Phú Yên phê duyệt,0,74,0,18,0.0,1.0,seen
+20160527_0173_25432_1,tg_2_3,id_0173,và giao cho UBND huyện Sông Cầu thực hiện. Sơ đồ qui hoạch được chính,và giao cho UBND huyện Sông Cầu thực hiện. Sơ đồ qui hoạch được chính,0,69,0,15,0.0,1.0,seen
+20160527_0173_25432_1,tg_3_0,id_0173,Một số người đã xin được giấy phép UBND xã Xuân Hải để đổ đất nâng mặt,Một số người đã xin được giấy phép UBND xã Xuân Hải để đổ đất nâng mặt,0,70,0,17,0.0,1.0,seen
+20160527_0175_25464_1,tg_1_3,id_0175,không thực hiện thủ tục hành chính mà theo qui định đã đủ điều kiện để,không thực hiện thủ tục hành chính mà theo qui định đã đủ điều kiện để,0,70,0,16,0.0,1.0,seen
+20160527_0175_25464_1,tg_4_2,id_0175,"thuận "" hay không "" thỏa thuận ""?","thuận "" hay không "" thỏa thuận ""?",0,33,0,8,0.0,1.0,seen
+20160530_0176_25288,tg_0_7,id_0176,"khu vực) để có cơ sở quản lý giá; quản lý khâu cung ứng, sử dụng thuốc tại cơ","khu vực) để có cơ sở quản lý giá; quản lý khâu cung ứng, sử dụng thuốc tại cơ",0,77,0,19,0.0,1.0,seen
+20160530_0177_9244_2,tg_0_5,id_0177,như muốn lao vào xe cấp cứu.,như muốn lao vào xe cấp cứu.,0,28,0,7,0.0,1.0,seen
+20160530_0178_9244_2,tg_0_5,id_0178,mạng như muốn lao vào xe cấp cứu.,mạng như muốn lao vào xe cấp cứu.,0,33,0,8,0.0,1.0,seen
+20160530_0178_9244_2,tg_3_0,id_0178,Mùi ói xông nồng nặc.,Mùi ói xông nồng nặc.,0,21,0,5,0.0,1.0,seen
+20160602_0180_26558_3,tg_0_0,id_0180,Chương trình hành động thực hiện Nghị quyết trung ương 9 - khóa IX,Chương trình hành động thực hiện Nghị quyết trung ương 9 - khóa IX,0,66,0,14,0.0,1.0,seen
+20160602_0180_26558_3,tg_0_3,id_0180,"thần nghị quyết trung ương 6 (lần 2). Theo đó, tiếp tục thực","thần nghị quyết trung ương 6 (lần 2). Theo đó, tiếp tục thực",0,60,0,13,0.0,1.0,seen
+20160602_0180_26558_3,tg_0_7,id_0180,các công trình trọng điểm.,các công trình trọng điểm.,0,26,0,5,0.0,1.0,seen
+20160602_0180_26558_3,tg_1_1,id_0180,có hành vi sai trái và những người bao che. Thực hiện tốt các quy,có hành vi sai trái và những người bao che. Thực hiện tốt các quy,0,65,0,15,0.0,1.0,seen
+20160602_0180_26558_3,tg_1_4,id_0180,của tổ chức cơ sở Đảng. Tiếp tục đổi mới và nâng cao công,của tổ chức cơ sở Đảng. Tiếp tục đổi mới và nâng cao công,0,57,0,14,0.0,1.0,seen
+20160602_0180_26558_3,tg_1_6,id_0180,cấp ủy Đảng theo phương châm hướng mạnh về cơ sở.,cấp ủy Đảng theo phương châm hướng mạnh về cơ sở.,0,49,0,11,0.0,1.0,seen
+20160602_0180_26558_3,tg_2_1,id_0180,"kỷ luật trong bộ máy hành chính, nâng cao tinh thần trách","kỷ luật trong bộ máy hành chính, nâng cao tinh thần trách",0,57,0,12,0.0,1.0,seen
+20160602_0180_26558_3,tg_2_4,id_0180,tố cáo. Xây dựng hoàn thiện hệ thống các qui trình thủ tục,tố cáo. Xây dựng hoàn thiện hệ thống các qui trình thủ tục,0,58,0,13,0.0,1.0,seen
+20160602_0180_26558_3,tg_3_0,id_0180,"Xây dựng và phát triển đội ngũ CB - CC có chất lượng chuyên môn cao,","Xây dựng và phát triển đội ngũ CB - CC có chất lượng chuyên môn cao,",0,68,0,16,0.0,1.0,seen
+20160602_0180_26558_3,tg_3_6,id_0180,ngành công nghiệp.,ngành công nghiệp.,0,18,0,3,0.0,,short
+20160602_0180_26558_3,tg_4_1,id_0180,các nguồn vốn cho ngân sách. Tổng kết quá trình cổ phần hóa doanh,các nguồn vốn cho ngân sách. Tổng kết quá trình cổ phần hóa doanh,0,65,0,14,0.0,1.0,seen
+20160602_0180_26558_3,tg_5_0,id_0180,Nâng cao năng lực quản lý nhà nước trên các lĩnh vực kinh doanh,Nâng cao năng lực quản lý nhà nước trên các lĩnh vực kinh doanh,0,63,0,14,0.0,1.0,seen
+20160602_0181_25439_1,tg_1_2,id_0181,"Qua báo chí, bản thân tôi đã được biết về việc tố cáo những sai phạm của","Qua báo chí, bản thân tôi đã được biết về việc tố cáo những sai phạm của",0,72,0,17,0.0,1.0,seen
+20160602_0181_25439_1,tg_1_3,id_0181,"công trình đường liên cảng A5 mấy năm trước đây, nhưng nay mới biết","công trình đường liên cảng A5 mấy năm trước đây, nhưng nay mới biết",0,67,0,14,0.0,1.0,seen
+20160602_0181_25439_1,tg_1_6,id_0181,hiệu hiệp sĩ.,hiệu hiệp sĩ.,0,13,0,3,0.0,,short
+20160602_0181_25439_1,tg_4_5,id_0181,của mình.,của mình.,0,9,0,2,0.0,,short
+20160602_0181_25439_1,tg_6_0,id_0181,"Và hôm nay, chúng ta cũng cần hỏi câu hỏi này với chính mình.","Và hôm nay, chúng ta cũng cần hỏi câu hỏi này với chính mình.",0,61,0,14,0.0,1.0,seen
+20160602_0182_25432_1,tg_0_5,id_0182,người có thông tin sớm nhất về việc giao đất ở khu qui hoạch dân,người có thông tin sớm nhất về việc giao đất ở khu qui hoạch dân,0,64,0,15,0.0,0.75,seen
+20160602_0182_25432_1,tg_0_6,id_0182,"cư mới tại xã Xuân Hải, huyện Sông Cầu, tỉnh Phú Yên.","cư mới tại xã Xuân Hải, huyện Sông Cầu, tỉnh Phú Yên.",0,53,0,12,0.0,1.0,seen
+20160602_0182_25432_1,tg_1_2,id_0182,sơ xin giao (mua) đất của người dân từ thành phố Qui Nhơn,sơ xin giao (mua) đất của người dân từ thành phố Qui Nhơn,0,57,0,13,0.0,1.0,seen
+20160602_0182_25432_1,tg_1_3,id_0182,(Bình Định) và huyện Sông Cầu (Phú Yên) đã được UBND huyện,(Bình Định) và huyện Sông Cầu (Phú Yên) đã được UBND huyện,0,58,0,12,0.0,1.0,seen
+20160602_0182_25432_1,tg_2_1,id_0182,Hải được đầu tư theo phương thức chuyển giao quyền sử dụng đất,Hải được đầu tư theo phương thức chuyển giao quyền sử dụng đất,0,62,0,13,0.0,1.0,seen
+20160602_0182_25432_1,tg_3_2,id_0182,cản quyết liệt. Còn UBND huyện Sông Cầu lại không trả lời dứt,cản quyết liệt. Còn UBND huyện Sông Cầu lại không trả lời dứt,0,61,0,13,0.0,1.0,seen
+20160602_0182_25432_1,tg_3_5,id_0182,hộ mua đất ở khu dân cư mới Xuân Hải đột ngột bị mời về,hộ mua đất ở khu dân cư mới Xuân Hải đột ngột bị mời về,0,55,0,15,0.0,1.0,seen
+20160602_0182_25432_1,tg_4_0,id_0182,Trong lúc nhiều công dân có đất tại khu dân cư mới Xuân Hải,Trong lúc nhiều công dân có đất tại khu dân cư mới Xuân Hải,0,59,0,14,0.0,1.0,seen
+20160602_0182_25432_1,tg_4_6,id_0182,ngày 15 - 12 - 2003 của UBND tỉnh Phú Yên là phải thu hồi đất,ngày 15 - 12 - 2003 của UBND tỉnh Phú Yên là phải thu hồi đất,0,61,0,16,0.0,1.0,seen
+20160602_0182_25432_1,tg_4_7,id_0182,của các hộ dân ngoài xã Xuân Hải.,của các hộ dân ngoài xã Xuân Hải.,0,33,0,8,0.0,1.0,seen
+20160602_0184_25300,tg_1_2,id_0184,định nếu VN muốn giải quyết được mục tiêu cung cấp nước sạch cho 85% dân,định nếu VN muốn giải quyết được mục tiêu cung cấp nước sạch cho 85% dân,0,72,0,16,0.0,1.0,seen
+20160602_0184_25300,tg_1_6,id_0184,tham gia thực hiện phương thức quản lý tài nguyên nước.,tham gia thực hiện phương thức quản lý tài nguyên nước.,0,55,0,11,0.0,1.0,seen
+20160603_0185_25300,tg_1_6,id_0185,thực hiện phương thức quản lý tài nguyên nước.,thực hiện phương thức quản lý tài nguyên nước.,0,46,0,9,0.0,1.0,seen
+20160603_0186_9244_2,tg_0_5,id_0186,cấp cứu.,cấp cứu.,0,8,0,2,0.0,,short
+20160603_0188_25311,tg_0_0,id_0188,17 lao động trở về từ Malaysia vì không có việc làm. Tại Công ty Thương mại xuất,17 lao động trở về từ Malaysia vì không có việc làm. Tại Công ty Thương mại xuất,0,80,0,18,0.0,1.0,seen
+20160603_0188_25311,tg_0_1,id_0188,"nhập khẩu Bình Phước, từ ngày 17 - 3 - 2004 đến nay đã có 17 lao động trở về từ Malaysia","nhập khẩu Bình Phước, từ ngày 17 - 3 - 2004 đến nay đã có 17 lao động trở về từ Malaysia",0,88,0,22,0.0,1.0,seen
+20160603_0189_25311,tg_0_0,id_0189,17 lao động trở về từ Malaysia vì không có việc làm. Tại Công ty,17 lao động trở về từ Malaysia vì không có việc làm. Tại Công ty,0,64,0,15,0.0,1.0,seen
+20160603_0189_25311,tg_0_2,id_0189,nay đã có 17 lao động trở về từ Malaysia vì không có việc làm và,nay đã có 17 lao động trở về từ Malaysia vì không có việc làm và,0,64,0,16,0.0,1.0,seen
+20160603_0189_25311,tg_0_3,id_0189,vì công ty không thực hiện đúng hợp đồng như đã cam kết. Trong số,vì công ty không thực hiện đúng hợp đồng như đã cam kết. Trong số,0,65,0,15,0.0,1.0,seen
+20160603_0189_25311,tg_0_4,id_0189,"đó, một lao động phải đi về bằng đường bộ, vượt qua các cửa khẩu Thái","đó, một lao động phải đi về bằng đường bộ, vượt qua các cửa khẩu Thái",0,69,0,16,0.0,1.0,seen
+20160603_0189_25311,tg_0_7,id_0189,việc là công nhân xây dựng.,việc là công nhân xây dựng.,0,27,0,6,0.0,1.0,seen
+20160603_0189_25311,tg_1_0,id_0189,"Tuy nhiên theo các lao động này, bảy tháng qua họ chỉ có việc làm ít ngày,","Tuy nhiên theo các lao động này, bảy tháng qua họ chỉ có việc làm ít ngày,",0,74,0,17,0.0,1.0,seen
+20160603_0189_25311,tg_1_1,id_0189,"không có lương, bị chuyển nhượng, "" bán "" qua lại giữa nhiều nhà môi giới,","không có lương, bị chuyển nhượng, "" bán "" qua lại giữa nhiều nhà môi giới,",0,74,0,16,0.0,1.0,seen
+20160603_0190_9244_2,tg_3_0,id_0190,Mùi ói xông nồng nặc.,Mùi ói xông nồng nặc.,0,21,0,5,0.0,1.0,seen
+20160603_0191_25288,tg_0_7,id_0191,"thuốc tại cơ sở khám chữa bệnh, trách nhiệm của bác sĩ kê đơn thuốc...","thuốc tại cơ sở khám chữa bệnh, trách nhiệm của bác sĩ kê đơn thuốc...",0,70,0,15,0.0,1.0,seen
+20160603_0192_25272,tg_0_0,id_0192,Sẽ tổ chức phố đi bộ tại Hội An. Chủ tịch UBND tỉnh Quảng Nam,Sẽ tổ chức phố đi bộ tại Hội An. Chủ tịch UBND tỉnh Quảng Nam,0,61,0,15,0.0,1.0,seen
+20160603_0192_25272,tg_1_2,id_0192,dự án do ICA đề xuất trong phát triển du lịch miền Trung như,dự án do ICA đề xuất trong phát triển du lịch miền Trung như,0,60,0,14,0.0,1.0,seen
+20160603_0192_25272,tg_1_7,id_0192,"thị cổ Hội An, chương trình quản lý đô thị cổ Hội An, quản lý","thị cổ Hội An, chương trình quản lý đô thị cổ Hội An, quản lý",0,61,0,15,0.0,0.4167,novel
+20160604_0193_25627_3,tg_0_3,id_0193,"đến đưa đi bệnh viện. 12 người trong tù ra, số còn lại thất nghiệp không","đến đưa đi bệnh viện. 12 người trong tù ra, số còn lại thất nghiệp không",0,72,0,16,0.0,1.0,seen
+20160604_0193_25627_3,tg_2_1,id_0193,kiểm soát được một phần sự việc. Sự việc liên tục xảy ra khiến hai bên,kiểm soát được một phần sự việc. Sự việc liên tục xảy ra khiến hai bên,0,70,0,16,0.0,1.0,seen
+20160604_0194_25475,tg_0_0,id_0194,TP.HCM : vay 500 tỉ đồng triển khai gấp các dự án cấp nước. UBND TP.HCM vừa đề,TP.HCM : vay 500 tỉ đồng triển khai gấp các dự án cấp nước. UBND TP.HCM vừa đề,0,78,0,18,0.0,1.0,seen
+20160604_0195_26558_2,tg_1_5,id_0195,"thiếu bền vững này "". Theo ông Lịch, giá trị gia tăng của công nghiệp cực thấp,","thiếu bền vững này "". Theo ông Lịch, giá trị gia tăng của công nghiệp cực thấp,",0,79,0,17,0.0,1.0,seen
+20160604_0196_9244_2,tg_0_0,id_0196,Chiếc xe cấp cứu của chúng tôi băng băng với tốc độ chóng mặt. Đang giờ tan,Chiếc xe cấp cứu của chúng tôi băng băng với tốc độ chóng mặt. Đang giờ tan,0,75,0,17,0.0,1.0,seen
+20160604_0196_9244_2,tg_2_0,id_0196,"Thấy ổn, cùng với người nhà, CCV chuyển bệnh nhân ra băng ca, đưa lên xe.","Thấy ổn, cùng với người nhà, CCV chuyển bệnh nhân ra băng ca, đưa lên xe.",0,73,0,16,0.0,1.0,seen
+20160604_0196_9244_2,tg_3_0,id_0196,Mùi ói xông nồng nặc.,Mùi ói xông nồng nặc.,0,21,0,5,0.0,1.0,seen
+20160604_0198_25300,tg_1_7,id_0198,nước.,nước.,0,5,0,1,0.0,,short
+20160722_0200_28472_1,tg_2_4,CaoHoangMinhTriet,Bộ để điều tra mở rộng.,Bộ để điều tra mở rộng.,0,23,0,6,0.0,1.0,seen
+20160722_0200_28472_1,tg_3_3,CaoHoangMinhTriet,"gần hai năm mới bị phát hiện. Nhưng sau đó, vụ án đã không được đưa ra xét xử. Sai phạm","gần hai năm mới bị phát hiện. Nhưng sau đó, vụ án đã không được đưa ra xét xử. Sai phạm",0,87,0,21,0.0,1.0,seen
+20160722_0201_26749_2,tg_2_1,LuuHoangPhucHau,"mua dâm tại khách sạn Ngọc Vân 2, tiếp tục điều tra làm rõ để xử lý hành","mua dâm tại khách sạn Ngọc Vân 2, tiếp tục điều tra làm rõ để xử lý hành",0,72,0,18,0.0,1.0,seen
+20160722_0201_26749_2,tg_3_0,LuuHoangPhucHau,Nhưng đến nay đã ba năm kể từ thời điểm đường dây mua bán dâm,Nhưng đến nay đã ba năm kể từ thời điểm đường dây mua bán dâm,0,61,0,15,0.0,1.0,seen
+20160722_0201_26749_2,tg_3_3,LuuHoangPhucHau,"điều tra xử lý tiếp theo cũng sẽ "" chìm xuồng "" như thực tế nhiều","điều tra xử lý tiếp theo cũng sẽ "" chìm xuồng "" như thực tế nhiều",0,65,0,16,0.0,1.0,seen
+20160722_0201_26749_2,tg_4_0,LuuHoangPhucHau,"Tách ra điều tra là đúng, để không làm ảnh hưởng đến việc điều","Tách ra điều tra là đúng, để không làm ảnh hưởng đến việc điều",0,62,0,14,0.0,1.0,seen
+20160722_0201_26749_2,tg_4_6,LuuHoangPhucHau,phòng thì phát sinh...,phòng thì phát sinh...,0,22,0,4,0.0,1.0,seen
+20160722_0201_26749_2,tg_5_1,LuuHoangPhucHau,"vực cảnh sát, nhưng cũng chính bộ phận này của VKS ra cáo trạng","vực cảnh sát, nhưng cũng chính bộ phận này của VKS ra cáo trạng",0,63,0,14,0.0,1.0,seen
+20160722_0201_26749_2,tg_6_0,LuuHoangPhucHau,Trước mắt tôi sẽ yêu cầu ông Phương báo cáo lại vụ việc. Tại phiên,Trước mắt tôi sẽ yêu cầu ông Phương báo cáo lại vụ việc. Tại phiên,0,66,0,15,0.0,1.0,seen
+20160722_0202_26749_1,tg_3_8,NguyenDucVanThanh,điều tra đã kết luận.,điều tra đã kết luận.,0,21,0,5,0.0,1.0,seen
+20160722_0202_26749_1,tg_5_7,NguyenDucVanThanh,yên đến giờ phút này.,yên đến giờ phút này.,0,21,0,5,0.0,1.0,seen
+20160722_0202_26749_1,tg_6_1,NguyenDucVanThanh,việc đảng viên đi vào những chỗ không lành mạnh. Những dư,việc đảng viên đi vào những chỗ không lành mạnh. Những dư,0,57,0,12,0.0,1.0,seen
+20160722_0202_26749_1,tg_7_3,NguyenDucVanThanh,ông.,ông.,0,4,0,1,0.0,,short

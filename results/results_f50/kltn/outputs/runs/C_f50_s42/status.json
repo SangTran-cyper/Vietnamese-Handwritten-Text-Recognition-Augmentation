@@ -1,0 +1,10 @@
+{
+  "status": "completed",
+  "best_val_cer_micro": 0.09610651152383083,
+  "epochs_run": 15,
+  "stopped": null,
+  "peak_gpu_mem_gb": 9.57,
+  "test_cer_micro": 0.08440386738843554,
+  "test_wer_micro": 0.21818322440929658,
+  "sec_total": 6989.6
+}
