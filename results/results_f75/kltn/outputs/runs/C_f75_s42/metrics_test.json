@@ -1,0 +1,47 @@
+{
+  "all": {
+    "n_samples": 1634,
+    "n_empty_refs": 0,
+    "ref_chars": 111393,
+    "ref_words": 25859,
+    "char_edits": 6935,
+    "word_edits": 4375,
+    "cer_micro": 0.06225705385437146,
+    "wer_micro": 0.16918674349356125,
+    "cer_macro": 0.062497113643737376,
+    "wer_macro": 0.1709261619020799,
+    "normalization": "NFC; whitespace runs -> single space, trimmed; case, punctuation and diacritics kept; Levenshtein sub=ins=del=1; CER over characters, WER over space-separated words"
+  },
+  "novel": {
+    "n_samples": 349,
+    "n_empty_refs": 0,
+    "ref_chars": 22949,
+    "ref_words": 5323,
+    "char_edits": 2018,
+    "word_edits": 1272,
+    "cer_micro": 0.08793411477624298,
+    "wer_micro": 0.23896299079466465,
+    "cer_macro": 0.08736701541554447,
+    "wer_macro": 0.23730743079124567,
+    "normalization": "NFC; whitespace runs -> single space, trimmed; case, punctuation and diacritics kept; Levenshtein sub=ins=del=1; CER over characters, WER over space-separated words"
+  },
+  "seen": {
+    "n_samples": 1243,
+    "n_empty_refs": 0,
+    "ref_chars": 88023,
+    "ref_words": 20443,
+    "char_edits": 4889,
+    "word_edits": 3079,
+    "cer_micro": 0.05554230144394079,
+    "wer_micro": 0.15061390206916794,
+    "cer_macro": 0.05512678709351801,
+    "wer_macro": 0.14948221121093094,
+    "normalization": "NFC; whitespace runs -> single space, trimmed; case, punctuation and diacritics kept; Levenshtein sub=ins=del=1; CER over characters, WER over space-separated words"
+  },
+  "n_lines": 1634,
+  "n_novel": 349,
+  "n_seen": 1243,
+  "n_short": 42,
+  "strata_rule": "4-gram share vs full train text; seen if >= 0.5, novel if < 0.5, short if fewer than 4 words",
+  "test_loss": 0.27177415231887975
+}

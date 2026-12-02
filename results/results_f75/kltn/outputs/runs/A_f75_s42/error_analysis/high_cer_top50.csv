@@ -1,0 +1,51 @@
+﻿file,group_id,writer_id,ref,hyp,char_edits,ref_chars,word_edits,ref_words,cer,ngram_seen_ratio,stratum
+20160518_0156_25302,tg_2_7,id_0156,là thanh niên 20 - 29 tuổi.,của năm.,23,27,7,7,0.8518518518518519,1.0,seen
+20160523_0163_9244_1,tg_0_4,id_0163,"xin cấp cứu... Đó chỉ là một trong hàng ngàn trường hợp "" không nhờ cấp cứu đã... "".",của quảnh... Tới chỉ cập trong này ngày tuy tiệng cảng trường từng tiêu bao nước,56,84,17,19,0.6666666666666666,1.0,seen
+20160530_0177_9244_2,tg_1_5,id_0177,mũi thuốc thông tiểu.,rảo thủ trang của,13,21,4,4,0.6190476190476191,1.0,seen
+20160510_0148_25472,tg_2_6,id_0148,cho NH NN & PTNT trung ương.,choI UBND & PTNT đượng ứng.,10,28,5,7,0.35714285714285715,1.0,seen
+20160603_0186_9244_2,tg_1_2,id_0186,"Huệ đem chiếc băng ca đẩy vào nhà có nạn nhân. Người bệnh là một bà cụ lớn tuổi, bị bí tiểu bụng","thực được chức bảng ca đấy vào nhà có mại nhiều. Chỉ lợn là một bà cục chỉ tuổi, bị bì trải bịnh",34,96,14,23,0.3541666666666667,1.0,seen
+20151209_0144_7398_2,tg_3_6,id_0144,"Tư vấn phòng chống HIV / AIDS của thành phố đã về Hòa Châu, nơi",tư vấn phòng dồng HếV / tỉnh của thành phát đị xe thòa chân mơ,21,63,10,15,0.3333333333333333,0.0,novel
+20160523_0165_25464_1,tg_3_8,id_0165,"nghiệp "".",ghiệp.,3,9,2,2,0.3333333333333333,,short
+20151209_0144_7398_2,tg_1_5,id_0144,mang thai. Rồi em dâu tôi sinh con mới được hai tháng cũng chết.,nay thì. Rồi sau dây ra sinh em nước được hai đứng cũng chết.,21,64,8,14,0.328125,0.0,novel
+20160530_0178_9244_2,tg_1_4,id_0178,như cái trống hầu. BS Hà vừa chẩn đoán bệnh vừa an ủi và động viên tinh thần.,như cái trống hần. BS Hà vừa an ủi và đây viên thanh thần.,25,77,7,18,0.3246753246753247,1.0,seen
+20160525_0169_25627_2,tg_1_1,id_0169,"lý lao động và chuyên gia tại Malaysia (ở Kuala Lumpur), đói và khát, ngủ tạm","lý lao động và chuyện gia tại Mai, khăn (ĩ khi đang lan), đoác và khát, ngủ tạm",24,77,8,16,0.3116883116883117,1.0,seen
+20160524_0166_9415_2,tg_5_3,id_0166,giấy tờ chưa tìm được chủ. Lại có nhiều giấy tờ bị những chủ nhân từ chối nhận lại.,quảy sờ kưa trìn được chủa. Lại có thức gấy tờ bị trường chủ nhân trìn địa nhận lại.,25,83,10,19,0.30120481927710846,1.0,seen
+20151209_0144_7398_1,tg_1_6,id_0144,buồn thảm.,buôi thẩm.,3,10,2,2,0.3,,short
+20160518_0155_25344,tg_1_6,id_0155,"có sự tham gia của các quốc gia, những cuộc đối thoại trực tuyến...","và có sự tham gia, những cuộc đối thoại trực tuyến...",20,67,5,14,0.29850746268656714,1.0,seen
+20151209_0144_7398_2,tg_0_4,id_0144,ruộng lúa và nhà cổ hấp dẫn du khách. Nhà anh Diên cũng ở trên một con đường,Trưởng hói và nhà cổ hấp dân cho tranh. Nhà anh Dân cũng 8 một con đường,22,76,8,18,0.2894736842105263,0.0,novel
+20160602_0181_25439_1,tg_3_4,id_0181,"thảm, có phải là góp thêm phần làm xấu đi môi trường đầu tư của thành phố hay","thân, có phải là góp thân phần liên xác đội môi điều kiềm giều tư của thành phố hay",22,77,8,18,0.2857142857142857,1.0,seen
+20151209_0145_7276_1,tg_2_6,id_0145,""" Để nó phát ra tiếng động khi chim dính ấy mà "" - vừa nói ông H.",xe Để nó phát ra tống động khi chung nó chính ấy mà? vừa nói ông 1,18,65,9,18,0.27692307692307694,0.0,novel
+20160525_0169_25627_2,tg_2_4,id_0169,hoặc tiếp tục ở lại làm việc trong điều kiện khốn cùng như thế. Tất cả chúng tôi đều,hoặc tiến tục làm việc trong điều kiện khối cùng như thế. Chúng tôi đến mong,23,84,9,19,0.27380952380952384,1.0,seen
+20160602_0181_25439_1,tg_3_5,id_0181,"không, và cũng đồng nghĩa với việc mất đi bao nhiêu cơ hội làm việc và cải thiện cuộc","không, và cũng đồng nghĩa với đực mũa đi kéo nhiêu có hội việc làm và cả thuộn nật",23,85,9,19,0.27058823529411763,1.0,seen
+20160518_0153_25303,tg_1_4,id_0153,dưới mọi hình thức.,chiết mọi hình thức.,5,19,1,4,0.2631578947368421,1.0,seen
+20160604_0198_25300,tg_0_6,id_0198,tưới vào cuối vụ đông xuân.,Tưới vào cuốt vại đông Xuông.,7,27,4,6,0.25925925925925924,1.0,seen
+20151208_0146_7105_2,tg_3_4,id_0146,"Lắm lúc nhà không sẵn tiền, bà Tám phải mua chịu thực phẩm","Lắn lác nhà không cô sắn từa, hồ Tàu phải mưa chịu thực phảm",15,58,9,13,0.25862068965517243,0.0,novel
+20160604_0193_25627_3,tg_2_7,id_0193,"Malaysia qua Thái Lan, Campuchia và đến cửa khẩu An Giang.","Nhưng xia qua Thái Lan, Camphelưa và đối của khẩu An Giang",15,58,6,11,0.25862068965517243,1.0,seen
+20151209_0144_7398_1,tg_0_5,id_0144,"đến trường "". Nghẹn ngào, bà chỉ xuống hội trường, nơi đứa cháu gái 9 tuổi",""" Là trường "". Nghan ngày bà của cốn xuống hội trường, như đứa chái gái 9 tính",19,74,9,16,0.25675675675675674,0.0,novel
+20160603_0192_25272,tg_0_2,id_0192,"bộ tại 6 đường phố chính của khu phố cổ Hội An, đồng thời tổ chức chợ đêm, các","bộ tại 6 đường phố cổ tội An, đồng thời tổ chức chợ đơm, các",20,78,6,19,0.2564102564102564,1.0,seen
+20151209_0144_7398_2,tg_4_4,id_0144,"biết, nhưng người ta vẫn ơn ớn và vẫn cứ tránh không tiếp xúc với bất cứ ai","biết, nhưng giời ta vẫn ơn ớn và vẫn trăng tất xúc với bất lùng ai",19,75,6,18,0.25333333333333335,0.0,novel
+20151209_0144_7398_1,tg_1_5,id_0144,Mảnh vườn nghèo của bà cụ 70 nuôi một đứa cháu côi nhiễm HIV quá nhiều,Nảnh ười phèo của bà cụ to môi một đứa cháu với nhẩn HIV của nhiều,17,70,8,16,0.24285714285714285,0.0,novel
+20151209_0144_7398_2,tg_4_1,id_0144,"vì AIDS, nhưng đến nay đã qua nhiều lần xét nghiệm và vẫn tiếp tục theo dõi","Vì AIDS, nhưng đất nay đã nhữa hồi xét nghiện và vẫn tiếp tục theo chỉn",18,75,7,17,0.24,0.0,novel
+20151208_0146_7105_2,tg_3_5,id_0146,ngoài chợ để lo bữa cơm cho thợ. Ông Tám On và bạn bè không chỉ,"ngài chơ ở với bờ bữa cơm cho thợ, ông Tám ôn và bạn bờ không của",15,63,10,16,0.23809523809523808,0.0,novel
+20151209_0144_7398_2,tg_0_5,id_0144,đẹp. Người quê hiếu khách vậy mà không ai dẫn chúng tôi vào tận nhà anh.,hay. Người quê hấu khích vậy nào thông ai dãi chúng tôi và tội nhà conh,17,72,9,16,0.2361111111111111,0.0,novel
+20160603_0186_9244_2,tg_1_4,id_0186,Chi tiêm một mũi thuốc thông tiểu.,khi trên mủi thuốc thông tiểu.,8,34,4,7,0.23529411764705882,1.0,seen
+20151209_0144_7398_2,tg_3_2,id_0144,"chúng đang chứa một thằng cu nhiễm HIV "". Hằng ngày anh Diên phải rời nhà thật sớm","đang chứa một thẳng ai nhiễm HếV "". Hắng ngày anh Dân phải vì nhà thật tôi",19,82,8,18,0.23170731707317074,0.0,novel
+20151209_0144_7398_1,tg_2_5,id_0144,nhiễm HIV học chung với bọn trẻ. Làm sao mà tránh được chuyện lây,bị những HềV hạc chung tới bọn trẻ. Làm sao mà trước được chuyện lòng,15,65,7,14,0.23076923076923078,0.0,novel
+20151209_0145_7276_1,tg_2_5,id_0145,ống bơ đó là một hòn đá được buộc lủng lẳng bằng sợi dây chỉ.,công bới là một hòn đá được buộc lượng lắng bừng sự dây chủ,14,61,8,15,0.22950819672131148,0.0,novel
+20151209_0144_7398_2,tg_4_3,id_0144,Chuyện HIV lây nhiễm theo ba đường nào bây giờ dân xã Hòa Châu ai cũng,"chuyện HếV lấy nhẩn theo ba đường nào bây giờ dân, có thòa châu ai ủy",16,70,9,16,0.22857142857142856,0.0,novel
+20151209_0144_7398_2,tg_1_2,id_0144,lúc vớt xác đứa em trai dưới sông lên. Lúc ấy nó cưới vợ được hai tháng thì,"khí với đứa sau trại dưới sông lên. Lúc ấy, nó cấu vệ được hai tháng thì",17,75,8,18,0.22666666666666666,0.0,novel
+20160510_0148_25472,tg_2_3,id_0148,"kèm với những dự án đầu tư hoặc kinh doanh cụ thể. Tuy nhiên, khi HĐXX hỏi kỹ về",kèm những dự án đầu tư hoại hạnh doanh cụ thể tuy nhiên. Như ĐXX hỏi hỗng về,18,80,9,19,0.225,1.0,seen
+20160510_0148_25472,tg_2_4,id_0148,"cách sử dụng khoản vay từ NH NN & PTNT Hà Nội (8,3 tỉ đồng), Lã Thị Kim Oanh","cách sư dụng khoản vay tư NH & PTNT BàN & (Bộng đồng), Là Chị Kim Oanh",17,76,9,19,0.2236842105263158,1.0,seen
+20151208_0146_7105_2,tg_4_3,id_0146,"Tre), Chợ Gạo (Tiền Giang)... các ông vẫn khăn gói lên đường làm giúp mà","Trẻ, ảo (tiền Giang). các mguẫn khăn gói lên đường làm giúp và",16,72,8,15,0.2222222222222222,0.0,novel
+20151209_0144_7398_2,tg_4_5,id_0144,trong gia đình này. Sự cô lập đã đẩy gia đình anh Diên vào tình,trong gia đình này. Lại cơ liệt đã đấy gia đình anh hên vào điều,14,63,6,15,0.2222222222222222,0.0,novel
+20160510_0148_25472,tg_3_1,id_0148,"khoản chi cần thiết trong quá trình thực hiện dự án "" được Lã Thị Kim Oanh lặp đi",khản Chi cần thiết trong quí trình thực hiện điện Là Thu km Oanh lặp đi,18,81,10,19,0.2222222222222222,0.875,seen
+20160517_0149_9539_2,tg_3_5,id_0149,Chú bảo :,Chú bảo.,2,9,2,3,0.2222222222222222,,short
+20160527_0174_25300,tg_0_2,id_0174,sẽ thiếu nước ngọt và bị nước mặn xâm nhập trên diện rộng vì từ nay đến tháng 5 - 2004,có đến nước ngọi và bị nước mặn vận Một tai diện sộng vì từ nay đến tháng 5 - 2004.,19,86,8,21,0.22093023255813954,1.0,seen
+20160510_0148_25472,tg_5_0,id_0148,"Theo dự kiến, hôm nay 24 - 3, HĐXX sẽ chuyển sang thẩm vấn nội dung cố ý","cho dự kiến, làm nay 21 - 3,10 - sẽ chuyền sang thảm vấn nôi dung cống",15,72,10,18,0.20833333333333334,1.0,seen
+20160603_0190_9244_2,tg_1_3,id_0190,"Người bệnh là một bà cụ lớn tuổi, bị bí tiểu bụng căng lên như cái trống hầu.","Người bệnh là một là cụ lớn tuổi, bí bói đểu lụng cáng lên như trống bắn",16,77,8,18,0.2077922077922078,1.0,seen
+20151209_0145_7276_2,tg_3_4,id_0145,"khá đủ tiện nghi sinh hoạt như : tivi, cassette... Chỉ tính","Khá đủ tiện nghi sinh hoạt như. Tivi, cản đa... Chủ tính",12,59,6,12,0.2033898305084746,0.0,novel
+20160523_0165_25464_1,tg_2_7,id_0165,"địa chính gốc, còn "" cửa "" ở cấp huyện chỉ giữ các bản sao.","đọc chính góc, còn "" của vở cấp huyện chỉ được giờ các bản sao.",12,59,7,15,0.2033898305084746,0.5,seen
+20160722_0202_26749_1,tg_3_5,NguyenDucVanThanh,"nhiên tất cả đều không bị khởi tố, truy tố trước pháp luật.","nhiên tiết cả đầu không bị lã hỗi tố, ông tố trước pháp luận.",12,59,6,13,0.2033898305084746,1.0,seen
+20151209_0144_7398_2,tg_4_2,id_0144,chặt nhưng chưa có kết luận cháu bé 24 tháng tuổi này cũng nhiễm HIV.,chặt nhưng chưa có hết hoạn chác ký 24 tháng tuổi này cũng bị nhẩn HàV.,14,69,7,15,0.2028985507246377,0.1667,novel
+20160603_0186_9244_2,tg_1_1,id_0186,"CCV mỗi người một việc. BS Hà chuẩn bị y cụ, ĐDV Kim Chi xách theo vali cấp cứu, ĐDV","CCV mỗi người một việc. BS Ya chuấn bị gọi, ĐDV kin Chi ván theo với cấp của ĐDV",17,84,8,20,0.20238095238095238,1.0,seen
+20151209_0144_7398_2,tg_1_4,id_0144,"việc gì để động viên thì nó đã phẫn chí mà chết, bỏ lại vợ trẻ đã","việc gi để đây ưu thì có đã phải chúc mà chết, bỏ lại vợ trẻ đã",13,65,6,17,0.2,0.0,novel
