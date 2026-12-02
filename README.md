@@ -1,6 +1,6 @@
-# Tăng cường dữ liệu cho nhận dạng chữ viết tay tiếng Việt trên người viết mới (VNOnDB + TrOCR)
+# Data Augmentation for Writer-Independent Vietnamese Handwritten Text Recognition
 
-Mã nguồn và kết quả thực nghiệm đi kèm bài báo:
+Mã nguồn và kết quả thực nghiệm của khóa luận tốt nghiệp *Data Augmentation for Writer-Independent Vietnamese Handwritten Text Recognition* và của bài báo đi kèm:
 
 > Trần Phước Sang, Lê Thị Vĩnh Thanh. *Tăng cường dữ liệu toàn dòng và mức nét cho nhận dạng chữ viết tay tiếng Việt trên người viết chưa xuất hiện: đánh giá có kiểm soát với TrOCR trên VNOnDB.* Student Scientific Research Communication, 2026.
 
