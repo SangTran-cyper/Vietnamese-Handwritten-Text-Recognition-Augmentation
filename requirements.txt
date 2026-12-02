@@ -1,0 +1,10 @@
+# Xử lý dữ liệu, kiểm tra, xem trước augmentation (máy cá nhân, CPU)
+numpy
+pandas
+pillow
+opencv-python
+matplotlib   # chỉ cần cho hình của src/aggregate.py
+# Huấn luyện (Kaggle GPU; đã kiểm chứng với torch 2.11.0+cu128 và transformers 5.20.2)
+torch
+transformers==5.20.2
+sentencepiece
